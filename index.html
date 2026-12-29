@@ -99,7 +99,6 @@ function card(it,num){
     <span class="tag">${fmtTime(it.published_at)}</span></div>
     <h2><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h2>
     ${it.summary?`<p>${esc(it.summary)}</p>`:""}
-    ${it.why_it_matters?`<div class="why">为什么重要：${esc(it.why_it_matters)}</div>`:""}
     ${it.opportunity?`<div class="opp">机会点：${esc(it.opportunity)}</div>`:""}
   </article>`;
 }
