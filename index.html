@@ -139,7 +139,7 @@ function buildChips(){
 buildChips();
 Promise.all([fetch("data/news.json?t="+Date.now()).then(r=>r.json()).catch(()=>({items:[]})),fetch("data/zh.json?t="+Date.now()).then(r=>r.json()).catch(()=>[])]).then(([d,zh])=>{
   const zhUrls=new Set(zh.map(i=>i.url));
-  DATA={...d,items:[...zh,...(d.items||[]).filter(i=>!zhUrls.has(i.url))]};
+  DATA={...d,items:zh};
   const order={"信息差":0,"科技与科学":1,"世界与经济":2,"社会与生活":3,"中国与亚太":4};
   DATA.items.sort((a,b)=>(order[a.category]-order[b.category])||
     String(b.published_at||b.first_seen||"").localeCompare(String(a.published_at||a.first_seen||"")));
