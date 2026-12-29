@@ -32,6 +32,7 @@ h1{font-size:26px;margin:0} h1 .hl{color:var(--accent)}
 .card h2{font-size:17px;line-height:1.45;margin:0 0 6px}
 .card h2 a{color:var(--text);text-decoration:none}
 .card p{color:#4a463c;font-size:14px;line-height:1.6;margin:0}
+.detail{margin-top:8px}.detail summary{cursor:pointer;color:var(--accent);font-size:13.5px;font-weight:700}.detail p{margin-top:6px}
 .why{margin-top:8px;font-size:13.5px;color:var(--gold);line-height:1.55}
 .opp{margin-top:8px;font-size:13.5px;color:#6b4e08;background:#fdf0c4;border:1px solid #d9b45b;border-radius:9px;padding:8px 10px;line-height:1.55}
 .quick{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0}
@@ -100,6 +101,7 @@ function card(it,num){
     <h2><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h2>
     ${it.summary?`<p>${esc(it.summary)}</p>`:""}
     ${it.why_it_matters?`<div class="why">${esc(it.why_it_matters)}</div>`:""}
+    ${it.detail?`<details class="detail"><summary>展开详细总结</summary><p>${esc(it.detail)}</p></details>`:""}
     ${it.opportunity?`<div class="opp">机会点：${esc(it.opportunity)}</div>`:""}
   </article>`;
 }
