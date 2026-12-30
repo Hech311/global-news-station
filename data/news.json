@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:44:53.833572+00:00",
+ "generated_at": "2026-12-30T01:50:55.191411+00:00",
  "categories": [
   "信息差",
   "科技与科学",
@@ -9,6 +9,1000 @@
  ],
  "count": 160,
  "items": [
+  {
+   "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
+   "summary": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.",
+   "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+   "source": "The New York Times",
+   "source_tier": "主流媒体",
+   "category": "世界与经济",
+   "region": "美洲",
+   "published_at": "2026-12-30T01:47:42+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-29T12:24:50.564648+00:00",
+   "heat": 30.95
+  },
+  {
+   "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+   "summary": "Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba.",
+   "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
+   "source": "The New York Times",
+   "source_tier": "主流媒体",
+   "category": "世界与经济",
+   "region": "中东",
+   "published_at": "2026-12-30T01:42:01+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 34.85
+  },
+  {
+   "title": "Cuba backlash puts distance between US and European allies",
+   "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+   "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "欧洲",
+   "published_at": "2026-12-30T01:33:11+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 33.7
+  },
+  {
+   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "source_tier": "权威媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2026-12-30T01:21:28+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-29T20:44:53.812965+00:00",
+   "heat": 53.51
+  },
+  {
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "source_tier": "权威媒体",
+   "category": "科技与科学",
+   "region": "全球",
+   "published_at": "2026-12-30T01:21:01+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 49.5
+  },
+  {
+   "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+   "summary": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro's tenure.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "美洲",
+   "published_at": "2026-12-30T01:13:25+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 37.37
+  },
+  {
+   "title": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
+   "summary": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.",
+   "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
+   "source": "The New York Times",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2026-12-30T01:13:03+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 42.37
+  },
+  {
+   "title": "The end of the world? Why some experts are worried - and others aren't",
+   "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+   "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "全球",
+   "published_at": "2026-12-30T01:03:49+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 33.21
+  },
+  {
+   "title": "US: F-16 fighter jets collide on tarmac of Arizona airport",
+   "summary": "The F-16 jets belong to the 162nd Wing, a unit of the Arizona Air National ‌Guard. Both pilots escaped without apparent injuries.",
+   "url": "https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-all-1573-rdf",
+   "source": "DW 德国之声",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "欧洲",
+   "published_at": "2026-12-30T01:00:00+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 33.15
+  },
+  {
+   "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
+   "summary": "Bureau of Meteorology records 35C at Sydney’s Observatory Hill weather station before 11am on Wednesday Get our breaking news email , free app or daily news podcast Temperatures are expected to soar past 40C in parts of New South Wales as firefighters prepare for high to extreme …",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
+   "source": "The Guardian",
+   "source_tier": "主流媒体",
+   "category": "世界与经济",
+   "region": "全球",
+   "published_at": "2026-12-30T00:59:01+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 30.13
+  },
+  {
+   "title": "Muslims in German town to lose prayer space after AfD resolution",
+   "summary": "Velten's Muslim and Christian leaders criticise the town council's decision to drop the group's prayer lease.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "科技与科学",
+   "region": "全球",
+   "published_at": "2026-12-30T00:56:56+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 33.1
+  },
+  {
+   "title": "Furore over ‘daily life monitors’ plan for foreigners in Japan’s Miyazaki",
+   "summary": "Governor-elect of Miyazaki prefecture Hideo Higashikokubaru said on Tuesday he would consider appointing officers to monitor the daily lives of foreign residents, if necessary, in the southwestern Japanese prefecture. The comedian-turned-politician said he intended to assess the …",
+   "url": "https://www.scmp.com/news/asia/east-asia/article/3379739/furore-over-daily-life-monitors-plan-foreigners-japans-miyazaki",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2026-12-30T00:52:56+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 34.03
+  },
+  {
+   "title": "Meet Hong Kong’s next-gen green innovators",
+   "summary": "[The content of this article has been produced by our advertising partner.] More than 700 young people and parents have participated in the GreenTech Youth Learning Lab, an initiative organised by The Hong Kong Federation of Youth Groups (HKFYG) Leadership Institute with the supp…",
+   "url": "https://www.scmp.com/presented/news/hong-kong/topics/nurturing-next-gen-innovators/article/3379207/meet-hong-kongs-next-gen-green-innovators",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2026-12-30T00:48:11+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 29.95
+  },
+  {
+   "title": "Adoption rights campaigner Philomena Lee dies aged 93",
+   "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
+   "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "source_tier": "权威媒体",
+   "category": "社会与生活",
+   "region": "全球",
+   "published_at": "2026-12-30T00:47:02+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 36.94
+  },
+  {
+   "title": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
+   "summary": "As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "美洲",
+   "published_at": "2026-12-30T00:45:12+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 32.9
+  },
+  {
+   "title": "Hong Kong illicit cigarette seizures could jump 20% as haul nears 700 million",
+   "summary": "Hong Kong customs officers have seized nearly 700 million illicit cigarettes between January and November, exceeding last year’s annual total, and expect the haul to grow by up to 20 per cent this year. Alan Lam Chak-lun, deputy head of the Customs and Excise Department’s revenue…",
+   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379720/hong-kong-illicit-cigarette-seizures-could-jump-20-haul-nears-700-million",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2026-12-30T00:30:07+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 29.65
+  },
+  {
+   "title": "你沒有想太多：與「有毒」家人相處真的會令人老得更快",
+   "summary": "你生命中每多一個「有毒」的人，生理年齡可能就會增加5.7個月。這是保護自己的方法。",
+   "url": "https://www.bbc.com/zhongwen/articles/cq999npg0558o/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "全球",
+   "published_at": "2026-12-30T00:24:10+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 32.55
+  },
+  {
+   "title": "國安案件判決、宏福苑追責、五年規劃——2026港澳年終回顧",
+   "summary": "2026年，「國家安全」仍是香港及澳門的主軸；宏福苑大火的影響亦貫穿全年。與此同時，香港逐步趨向融入中國策略。",
+   "url": "https://www.bbc.com/zhongwen/articles/ck200jzy0wgno/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "source_tier": "权威媒体",
+   "category": "中国与亚太",
+   "region": "全球",
+   "published_at": "2026-12-30T00:24:05+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 32.55
+  },
+  {
+   "title": "美國轟炸古巴如何影響中國在拉美戰略部署？",
+   "summary": "BBC中文訪問研究中美關係及拉丁美洲事務專家，梳理中古兩國關係連結，分析美國軍事行動背後的戰略考量及其潛在影響。",
+   "url": "https://www.bbc.com/zhongwen/articles/cv622x0y9g75o/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "source_tier": "权威媒体",
+   "category": "科技与科学",
+   "region": "美洲",
+   "published_at": "2026-12-30T00:24:00+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 32.55
+  },
+  {
+   "title": "China’s military build-up raises crisis risk with US and allies, Pentagon warns",
+   "summary": "Beijing’s rapid military build-up is heightening the risk of flashpoints involving Washington and its allies, even as the US stresses it has no desire for conflict, according to the Pentagon’s annual assessment released on Tuesday. “China’s growing military capabilities and opera…",
+   "url": "https://www.scmp.com/news/us/diplomacy/article/3379738/chinas-military-build-raises-crisis-risk-us-and-allies-pentagon-warns",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2026-12-30T00:14:52+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 29.4
+  },
+  {
+   "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+   "summary": "Forced to give up her three-year-old to Irish nuns who sold him, she campaigned successfully for Philomena’s Law Philomena Lee, whose search for her son inspired an Oscar-nominated film, has died aged 93, her family said. Lee was forced to give up her three-year-old child, Anthon…",
+   "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+   "source": "The Guardian",
+   "source_tier": "主流媒体",
+   "category": "社会与生活",
+   "region": "全球",
+   "published_at": "2026-12-30T00:05:50+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 33.25
+  },
+  {
+   "title": "Behind Trump’s Western Hemisphere Power Play",
+   "summary": "The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. military action in Cuba and elsewhere.",
+   "url": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
+   "source": "The New York Times",
+   "source_tier": "主流媒体",
+   "category": "世界与经济",
+   "region": "欧洲",
+   "published_at": "2026-12-30T00:05:49+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 29.25
+  },
+  {
+   "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+   "summary": "Border residents weigh security concerns against family ties and livelihoods.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "非洲",
+   "published_at": "2026-12-30T00:01:08+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 32.17
+  },
+  {
+   "title": "Japan’s 620-hour language and culture plan for foreigners draws backlash",
+   "summary": "A government working group has proposed that foreigners who want to settle permanently in Japan complete 620 hours of language and cultural training. Business groups, local councils and migrant-support organisations have raised objections, but the government is still pushing ahea…",
+   "url": "https://www.scmp.com/week-asia/people/article/3379680/japans-620-hour-language-and-culture-plan-foreigners-draws-backlash",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2026-12-30T00:00:25+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 33.16
+  },
+  {
+   "title": "Young Chinese officials warned to put party and country ahead of career ambitions",
+   "summary": "Young Chinese officials have been told not to put their own careers ahead of public service, with the Communist Party’s mouthpiece warning that thwarted ambition can lead to corruption. In a commentary published on Tuesday, People’s Daily warned officials against drawing up “road…",
+   "url": "https://www.scmp.com/news/china/politics/article/3379667/young-chinese-officials-warned-put-party-and-country-ahead-career-ambitions",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2026-12-30T00:00:20+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 29.16
+  },
+  {
+   "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+   "summary": "US president says Iran 'holding out' over Democratic 'retribution' threats once the party takes Congress on January 3.",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "美洲",
+   "published_at": "2026-12-30T00:00:00+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 32.15
+  },
+  {
+   "title": "Astronauts complete spacewalk to repair ISS cooling system",
+   "summary": "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "科技与科学",
+   "region": "全球",
+   "published_at": "2026-12-29T23:58:34+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 48.13
+  },
+  {
+   "title": "Manchester City draw at Everton to stumble in Premier League title race",
+   "summary": "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear.",
+   "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "全球",
+   "published_at": "2026-12-29T23:52:07+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 32.02
+  },
+  {
+   "title": "US arrests Venezuelan businessman with Maduro ties on money laundering charges, DoJ says",
+   "summary": "The ⁠US Justice ⁠Department said on Tuesday that ⁠a Homeland Security task force arrested a Venezuelan businessman with ties to the government of ousted Venezuelan President Nicolas Maduro on money laundering charges involving Venezuelan food ‌contracts and oil. Walid Badih El Ha…",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379737/us-arrests-venezuelan-businessman-maduro-ties-money-laundering-charges-doj-says",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "美洲",
+   "published_at": "2026-12-29T23:49:42+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 32.98
+  },
+  {
+   "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+   "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "美洲",
+   "published_at": "2026-12-29T23:46:29+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-29T20:44:53.812965+00:00",
+   "heat": 35.93
+  },
+  {
+   "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+   "summary": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.",
+   "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "美洲",
+   "published_at": "2026-12-29T23:44:52+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 35.9
+  },
+  {
+   "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+   "summary": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.",
+   "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2026-12-29T23:42:03+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 31.85
+  },
+  {
+   "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+   "summary": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
+   "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "欧洲",
+   "published_at": "2026-12-29T23:24:49+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 39.56
+  },
+  {
+   "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+   "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it l…",
+   "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+   "source": "The Verge",
+   "source_tier": "主流媒体",
+   "category": "科技与科学",
+   "region": "美洲",
+   "published_at": "2026-12-29T23:24:45+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 40.56
+  },
+  {
+   "title": "Palestinian-American father held in Israel’s Ofer prison without charge",
+   "summary": "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "美洲",
+   "published_at": "2026-12-29T23:12:08+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 31.35
+  },
+  {
+   "title": "Driver dies after car erupts in flames on Sydney Harbour Bridge",
+   "summary": "NSW police investigating after sole occupant found ‘deceased inside’ vehicle on Wednesday morning with traffic being diverted Get our breaking news email , free app or daily news podcast A driver has died in a car fire on the Sydney Harbour Bridge, with New South Wales police inv…",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
+   "source": "The Guardian",
+   "source_tier": "主流媒体",
+   "category": "世界与经济",
+   "region": "全球",
+   "published_at": "2026-12-29T23:05:41+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 28.25
+  },
+  {
+   "title": "How hedge funds and quant firms may fuel Hong Kong’s two-speed office recovery in 2027",
+   "summary": "Hong Kong’s office market is entering 2027 on a wave of financial-sector expansion, with hedge funds and quantitative trading firms aggressively snapping up space amid new tax incentives, even as the recovery remains sharply confined to Central’s premier towers. Citywide new offi…",
+   "url": "https://www.scmp.com/business/banking-finance/article/3379684/how-hedge-funds-and-quant-firms-may-fuel-hong-kongs-two-speed-office-recovery-2027",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2026-12-29T23:00:08+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 28.15
+  },
+  {
+   "title": "North Korea’s Kim condemns US attack on Cuba as ‘gravest form of violation of sovereignty’",
+   "summary": "North Korean leader Kim Jong-un condemned the US attack on Cuba, calling it the most severe violation of its sovereignty, even as he reported having “excellent” personal relations with US President Donald Trump, state media said on Wednesday. “We condemn in the strongest terms th…",
+   "url": "https://www.scmp.com/news/asia/east-asia/article/3379736/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2026-12-29T22:55:02+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 28.07
+  },
+  {
+   "title": "The Pope Got a Surprise Present: A Puppy",
+   "summary": "An anonymous donor gave Pope Leo XIV the 6-month-old chow chow. The Vatican said the puppy will be raised by the entire papal household.",
+   "url": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
+   "source": "The New York Times",
+   "source_tier": "主流媒体",
+   "category": "世界与经济",
+   "region": "美洲",
+   "published_at": "2026-12-29T22:46:05+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-29T20:44:53.812965+00:00",
+   "heat": 27.92
+  },
+  {
+   "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
+   "summary": "",
+   "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council",
+   "source": "The New York Times",
+   "source_tier": "主流媒体",
+   "category": "世界与经济",
+   "region": "美洲",
+   "published_at": "2026-12-29T22:45:09+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 47.9
+  },
+  {
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, …",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "source": "The Verge",
+   "source_tier": "主流媒体",
+   "category": "科技与科学",
+   "region": "美洲",
+   "published_at": "2026-12-29T22:44:41+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 31.9
+  },
+  {
+   "title": "US Congress talked tough on China but passed few bills",
+   "summary": "Countering China was a major theme across numerous committees in the US Congress during the two years of Republican control that ends at noon on Sunday. But only a small proportion of the bills introduced survived the legislative process, an analysis by the South China Morning Po…",
+   "url": "https://www.scmp.com/news/us/diplomacy/article/3379735/us-congress-talked-tough-china-passed-few-bills",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2026-12-29T22:31:21+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 27.67
+  },
+  {
+   "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+   "summary": "In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.",
+   "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+   "source": "The New York Times",
+   "source_tier": "主流媒体",
+   "category": "科技与科学",
+   "region": "美洲",
+   "published_at": "2026-12-29T22:24:29+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 31.56
+  },
+  {
+   "title": "SpaceX seeks US approval for Lunarlink satellite network around moon",
+   "summary": "SpaceX ⁠said it was ⁠seeking US approval for 605 ⁠satellites to relay communications to and from the moon, as the United States and China work to return humans to the moon. The proposed Lunarlink communications network would include 288 satellites ‌orbiting the moon to serve the …",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379734/spacex-seeks-us-approval-lunarlink-satellite-network-around-moon",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2026-12-29T22:21:41+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 27.51
+  },
+  {
+   "title": "UN Condemns U.S. Strikes while Miami cheers",
+   "summary": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+   "source": "NPR",
+   "source_tier": "主流媒体",
+   "category": "社会与生活",
+   "region": "美洲",
+   "published_at": "2026-12-29T22:11:00+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 27.33
+  },
+  {
+   "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+   "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and …",
+   "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+   "source": "The Guardian",
+   "source_tier": "主流媒体",
+   "category": "科技与科学",
+   "region": "美洲",
+   "published_at": "2026-12-29T22:09:49+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 31.31
+  },
+  {
+   "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+   "summary": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+   "source": "NPR",
+   "source_tier": "主流媒体",
+   "category": "社会与生活",
+   "region": "美洲",
+   "published_at": "2026-12-29T22:08:49+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 27.3
+  },
+  {
+   "title": "‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?",
+   "summary": "When US President Donald Trump and President Xi Jinping met at the G20 summit in Florida earlier this month, their public displays of warmth were unmistakable. At the morning plenary, Trump yielded the floor to Xi, calling him “a friend of mine” who was “respected by everybody, e…",
+   "url": "https://www.scmp.com/tech/tech-war/article/3379638/muddled-middle-us-ai-chip-dilemma-restrict-chinas-rise-or-keep-selling-it",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2026-12-29T22:00:22+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 31.16
+  },
+  {
+   "title": "Musk, Zuckerberg, Altman and others to face US Congress AI hearing",
+   "summary": "America’s leading artificial intelligence executives, including Elon Musk, Mark Zuckerberg and Sam Altman, will testify before lawmakers in February amid global calls for the US and China to establish AI guard rails, House Democrats announced on Tuesday. “The American people want…",
+   "url": "https://www.scmp.com/news/us/economy-trade-business/article/3379733/musk-zuckerberg-altman-and-others-face-us-congress-ai-hearing",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2026-12-29T22:00:04+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 31.15
+  },
+  {
+   "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+   "summary": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack. but offered Cuba little beyond words.",
+   "url": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+   "source": "The New York Times",
+   "source_tier": "主流媒体",
+   "category": "世界与经济",
+   "region": "美洲",
+   "published_at": "2026-12-29T21:59:24+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 39.14
+  },
+  {
+   "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+   "summary": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week. The tool,…",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+   "source": "The Guardian",
+   "source_tier": "主流媒体",
+   "category": "科技与科学",
+   "region": "全球",
+   "published_at": "2026-12-29T21:57:03+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 27.1
+  },
+  {
+   "title": "Trump ‘probably violates Constitution’ with early Truth Social feed to Wall Street: judge",
+   "summary": "US President Donald Trump is probably violating the Constitution by letting Wall Street firms pay US$100,000 a month to receive market-moving posts on his Truth Social platform sooner than the general public, a federal judge said on Tuesday. In a written ruling, Judge J. Paul Oet…",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379732/trump-probably-violates-constitution-early-truth-social-feed-wall-street-judge",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "美洲",
+   "published_at": "2026-12-29T21:50:12+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 26.99
+  },
+  {
+   "title": "Texas Landowners push back against the Trump administration's border wall plans",
+   "summary": "The Trump administration wants to build border wall through these landowners' property in south Texas.",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
+   "source": "NPR",
+   "source_tier": "主流媒体",
+   "category": "社会与生活",
+   "region": "美洲",
+   "published_at": "2026-12-29T21:46:38+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 26.93
+  },
+  {
+   "title": "The last working day for Link, the hospital dog",
+   "summary": "It can be difficult to leave a job, and a retirement can have a huge impact on a working environment. That was especially true for one worker at a children's hospital in Missouri",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6069964/the-last-working-day-for-link-the-hospital-dog",
+   "source": "NPR",
+   "source_tier": "主流媒体",
+   "category": "社会与生活",
+   "region": "美洲",
+   "published_at": "2026-12-29T21:46:35+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 26.93
+  },
+  {
+   "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+   "summary": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
+   "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "美洲",
+   "published_at": "2026-12-29T21:44:57+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 29.9
+  },
+  {
+   "title": "US isolated as UN security council members condemn attack on Cuba",
+   "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach…",
+   "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+   "source": "The Guardian",
+   "source_tier": "主流媒体",
+   "category": "世界与经济",
+   "region": "美洲",
+   "published_at": "2026-12-29T21:44:29+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-29T20:44:53.812965+00:00",
+   "heat": 38.89
+  },
+  {
+   "title": "Life goes on in Havana the day after",
+   "summary": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
+   "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+   "source": "NPR",
+   "source_tier": "主流媒体",
+   "category": "社会与生活",
+   "region": "美洲",
+   "published_at": "2026-12-29T21:41:24+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 26.84
+  },
+  {
+   "title": "Hezbollah supporters block Beirut roads over push to disarm group",
+   "summary": "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "全球",
+   "published_at": "2026-12-29T21:39:58+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 29.82
+  },
+  {
+   "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+   "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+   "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "美洲",
+   "published_at": "2026-12-29T21:34:32+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 29.73
+  },
+  {
+   "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+   "summary": "In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.",
+   "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+   "source": "The New York Times",
+   "source_tier": "主流媒体",
+   "category": "科技与科学",
+   "region": "美洲",
+   "published_at": "2026-12-29T21:31:26+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-29T20:44:53.812965+00:00",
+   "heat": 30.68
+  },
+  {
+   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+   "summary": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
+   "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+   "source": "The New York Times",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2026-12-29T21:30:47+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-29T12:24:50.564648+00:00",
+   "heat": 26.66
+  },
+  {
+   "title": "Hong Kong’s legal system is the best response to US chip curbs",
+   "summary": "Hong Kong appears in the newest US export control law, and not by implication or through the usual formula of “China, including Hong Kong”. The Export Controls Modernisation Act of 2026, which swept through Congress before Christmas, names Hong Kong and Macau directly in the lice…",
+   "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3379561/hong-kongs-legal-system-best-response-us-chip-curbs",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2026-12-29T21:30:09+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 26.65
+  },
+  {
+   "title": "Nigeria: ADC appeals ruling against presidential candidate",
+   "summary": "A leading Nigerian opposition party has urged the country's Supreme Court to ignore a ruling threatening its candidate for the 2027 presidential election.",
+   "url": "https://www.dw.com/en/nigeria-adc-appeals-ruling-against-presidential-candidate/a-80317544?maca=en-rss-en-all-1573-rdf",
+   "source": "DW 德国之声",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "非洲",
+   "published_at": "2026-12-29T21:22:00+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 29.52
+  },
+  {
+   "title": "Driver rescued alive after four days buried under snow in Kashmir",
+   "summary": "A driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2026-12-29T21:17:55+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 29.45
+  },
+  {
+   "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
+   "summary": "For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival.",
+   "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
+   "source": "The New York Times",
+   "source_tier": "主流媒体",
+   "category": "社会与生活",
+   "region": "美洲",
+   "published_at": "2026-12-29T21:17:53+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-29T12:24:50.564648+00:00",
+   "heat": 30.45
+  },
+  {
+   "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+   "summary": "The Atlantic crossing has long stood as one of the world’s most lethal migration corridors.",
+   "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "全球",
+   "published_at": "2026-12-29T21:06:31+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 29.26
+  },
+  {
+   "title": "By attacking Cuba, what is Trump trying to achieve?",
+   "summary": "The US attack on Cuba has opened up a new phase in the ongoing conflict between Washington and Havana. DW analyzes Donald Trump's objectives, and considers the likelihood of a negotiated solution.",
+   "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-all-1573-rdf",
+   "source": "DW 德国之声",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "美洲",
+   "published_at": "2026-12-29T21:04:00+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 37.22
+  },
+  {
+   "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+   "summary": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling Nasa and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the International Space Station , completing work to restore full functionalit…",
+   "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+   "source": "The Guardian",
+   "source_tier": "主流媒体",
+   "category": "科技与科学",
+   "region": "美洲",
+   "published_at": "2026-12-29T21:03:34+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 38.21
+  },
+  {
+   "title": "Google says hacker stole code from 2 Gemini AI models in data breach",
+   "summary": "A hacker stole software code from two of Google’s recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, the Alphabet-owned company said on Tuesday, in what experts said was the first disclosed theft of AI technology from a major Silicon Valley firm. In a blog post, …",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2026-12-29T20:56:01+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 46.08
+  },
+  {
+   "title": "Why a white man is fighting to keep a Caribbean island Black",
+   "summary": "A Bitcoin billionaire wants to build a private city covering almost 12% of the Caribbean island of Nevis.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "全球",
+   "published_at": "2026-12-29T20:45:22+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 28.91
+  },
+  {
+   "title": "Why has Trump attacked Cuba now?",
+   "summary": "Western allies say the US strike violates international law.",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "美洲",
+   "published_at": "2026-12-29T20:42:46+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 28.86
+  },
   {
    "title": "Ripple Effects From the Cuba Strikes",
    "summary": "President Trump is claiming the U.S. right to dominate the Western Hemisphere. Experts say that could embolden China to assert its power in Asia.",
@@ -21,35 +1015,21 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 30.96
+   "heat": 25.86
   },
   {
-   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-   "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "source_tier": "权威媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-29T20:40:58+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 53.93
-  },
-  {
-   "title": "Pup Max I: The Vatican Has a New Best Friend",
-   "summary": "Max, a 6-month-old chow chow, was a gift to Pope Leo XIV, but is being looked after by the entire papal household, the Vatican said.",
-   "url": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
-   "source": "The New York Times",
+   "title": "Politics overrules personal experience: partisanship and antidepressants",
+   "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+   "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+   "source": "Ars Technica",
    "source_tier": "主流媒体",
-   "category": "世界与经济",
-   "region": "全球",
-   "published_at": "2026-12-29T20:40:18+00:00",
+   "category": "科技与科学",
+   "region": "美洲",
+   "published_at": "2026-12-29T20:41:40+00:00",
    "why_it_matters": null,
    "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 30.92
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 25.85
   },
   {
    "title": "Spacewalk to replace faulty pump on ISS successful",
@@ -63,21 +1043,21 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 38.92
+   "heat": 33.82
   },
   {
-   "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
-   "summary": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.",
-   "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-   "source": "The New York Times",
-   "source_tier": "主流媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2026-12-29T20:32:19+00:00",
+   "title": "Tech Life",
+   "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "source_tier": "权威媒体",
+   "category": "科技与科学",
+   "region": "全球",
+   "published_at": "2026-12-29T20:30:00+00:00",
    "why_it_matters": null,
    "opportunity": null,
-   "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 30.79
+   "first_seen": "2026-12-30T01:50:55.170910+00:00",
+   "heat": 24.65
   },
   {
    "title": "Tech Life",
@@ -91,7 +1071,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 29.75
+   "heat": 24.65
   },
   {
    "title": "Here’s the latest.",
@@ -105,7 +1085,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 26.71
+   "heat": 21.61
   },
   {
    "title": "Several Cuban dissidents detained after US strike on Havana, rights groups say",
@@ -119,7 +1099,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 34.59
+   "heat": 29.49
   },
   {
    "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
@@ -133,7 +1113,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 42.52
+   "heat": 37.42
   },
   {
    "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
@@ -147,7 +1127,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 33.43
+   "heat": 28.33
   },
   {
    "title": "After sweeping victories, Serbia's Student List must now get to work",
@@ -161,7 +1141,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 33.32
+   "heat": 28.22
   },
   {
    "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
@@ -175,7 +1155,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 38.28
+   "heat": 37.18
   },
   {
    "title": "‘Hands off Cuba’: Protests continue over US air strikes",
@@ -189,7 +1169,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 41.28
+   "heat": 36.18
   },
   {
    "title": "MSF suspends South Sudan clinics after staff attacks",
@@ -203,7 +1183,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 33.27
+   "heat": 28.17
   },
   {
    "title": "8,000-year-old cave art under threat from mining boom in Turkey",
@@ -217,7 +1197,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 30.27
+   "heat": 25.17
   },
   {
    "title": "Several Cuban Activists Arrested After U.S. Strike",
@@ -231,7 +1211,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 34.15
+   "heat": 29.05
   },
   {
    "title": "Dirtier Air, Dirtier Water",
@@ -245,7 +1225,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 26.15
+   "heat": 21.05
   },
   {
    "title": "Judge Sets Next Steps in Elizabeth Holmes’s Attempt to Overturn Sentence",
@@ -259,7 +1239,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 29.92
+   "heat": 24.82
   },
   {
    "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
@@ -273,7 +1253,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 37.91
+   "heat": 32.81
   },
   {
    "title": "Mexican author of vampire novel that allegedly inspired murder denounces arrest",
@@ -287,7 +1267,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 29.75
+   "heat": 24.65
   },
   {
    "title": "Why has the US struck Cuba and what do we know so far?",
@@ -301,7 +1281,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 32.7
+   "heat": 23.6
   },
   {
    "title": "Air China’s Cuba flight will not take off after all following US strikes on Havana",
@@ -315,7 +1295,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 53.66
+   "heat": 40.56
   },
   {
    "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
@@ -329,7 +1309,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 33.54
+   "heat": 44.43
   },
   {
    "title": "UN Security Council members spar over US strike on Cuba, international law",
@@ -343,7 +1323,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 44.5
+   "heat": 39.4
   },
   {
    "title": "Israel joining UNICEF board despite killing over 20,000 children",
@@ -357,35 +1337,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 32.48
-  },
-  {
-   "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
-   "summary": "In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.",
-   "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
-   "source": "The New York Times",
-   "source_tier": "主流媒体",
-   "category": "科技与科学",
-   "region": "美洲",
-   "published_at": "2026-12-29T19:12:34+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 29.46
-  },
-  {
-   "title": "US isolated as UN security council members condemn attack on Cuba",
-   "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach…",
-   "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-   "source": "The Guardian",
-   "source_tier": "主流媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2026-12-29T19:06:27+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 41.36
+   "heat": 27.38
   },
   {
    "title": "Astronauts successfully replace cooling pump on International Space Station, Nasa says",
@@ -399,7 +1351,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 29.34
+   "heat": 32.24
   },
   {
    "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
@@ -413,21 +1365,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 37.21
-  },
-  {
-   "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
-   "summary": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at the UN Security Council.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2026-12-29T18:52:52+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 40.13
+   "heat": 36.11
   },
   {
    "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
@@ -441,49 +1379,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 44.1
-  },
-  {
-   "title": "US expands Tesla door handle probe to almost all vehicles in the country",
-   "summary": "US agency investigates Tesla models with electronic door handles, affecting nearly 3.7 million Teslas.",
-   "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2026-12-29T18:48:27+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 32.06
-  },
-  {
-   "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
-   "summary": "Sudan Doctors Network warns of further deaths as disease spreads at an overcrowded jail in Sudan’s Darfur region.",
-   "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "非洲",
-   "published_at": "2026-12-29T18:43:30+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 31.98
-  },
-  {
-   "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-   "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2026-12-29T18:33:55+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 35.82
+   "heat": 39.0
   },
   {
    "title": "German police identify suspect in building collapse that killed 2",
@@ -497,7 +1393,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 28.61
+   "heat": 23.51
   },
   {
    "title": "Flooding and power outages as storms hit US coasts",
@@ -511,7 +1407,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 31.51
+   "heat": 26.41
   },
   {
    "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
@@ -525,35 +1421,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 28.42
-  },
-  {
-   "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-   "summary": "The statement, signed by each country's top diplomat, signals deepening ties amid growing global uncertainty.",
-   "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2026-12-29T18:01:22+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 31.27
-  },
-  {
-   "title": "Some nations, including U.S. allies, take pains to soften criticism of the Cuba strikes.",
-   "summary": "",
-   "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/britain-france-australia-cuba-condemn",
-   "source": "The New York Times",
-   "source_tier": "主流媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2026-12-29T17:57:47+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 36.21
+   "heat": 23.32
   },
   {
    "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
@@ -567,7 +1435,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 39.15
+   "heat": 34.05
   },
   {
    "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
@@ -581,21 +1449,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 32.09
-  },
-  {
-   "title": "Hawaii volcano breaks record with 59th eruption since 2024",
-   "summary": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
-   "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "全球",
-   "published_at": "2026-12-29T17:48:33+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 31.06
+   "heat": 30.99
   },
   {
    "title": "US and China clash at UN Security Council over strikes on Cuba",
@@ -609,7 +1463,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 56.06
+   "heat": 46.96
   },
   {
    "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
@@ -623,7 +1477,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 30.97
+   "heat": 21.87
   },
   {
    "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
@@ -637,49 +1491,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 31.87
-  },
-  {
-   "title": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
-   "summary": "In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?",
-   "url": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-all-1573-rdf",
-   "source": "DW 德国之声",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "中东",
-   "published_at": "2026-12-29T17:33:00+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 30.8
-  },
-  {
-   "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-   "summary": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
-   "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
-   "source": "The New York Times",
-   "source_tier": "主流媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2026-12-29T17:31:00+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 27.77
-  },
-  {
-   "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
-   "summary": "An analytics firm said 61 new accounts placed bets worth $17,000 on US strike, raising concerns about insider trading Dozens of newly created accounts placed bets on the prediction market platform Polymarket ahead of the US strike on Cuba early on Monday, raising concerns about i…",
-   "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
-   "source": "The Guardian",
-   "source_tier": "主流媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2026-12-29T17:22:00+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 27.62
+   "heat": 26.77
   },
   {
    "title": "More than just doner: 65 years of Turkish cuisine in Germany",
@@ -693,21 +1505,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 30.57
-  },
-  {
-   "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
-   "summary": "The allegations hark back to Cold War-era accusations linking civil rights groups to communist influence, analysts say.",
-   "url": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2026-12-29T17:04:51+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 30.33
+   "heat": 25.47
   },
   {
    "title": "New AI tool spots heart inflammation years before it can cause heart attack",
@@ -721,7 +1519,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 27.25
+   "heat": 22.15
   },
   {
    "title": "Admiralty MTR flashes ‘station closed’ and fire alert, but trains run as normal",
@@ -735,7 +1533,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 27.13
+   "heat": 22.03
   },
   {
    "title": "Russia and Ukraine to swap POWs as Kyiv warns of major missile strike before ceasefire",
@@ -749,21 +1547,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 31.11
-  },
-  {
-   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-   "summary": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
-   "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-   "source": "The New York Times",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-29T16:48:41+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 27.06
+   "heat": 26.01
   },
   {
    "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
@@ -773,81 +1557,11 @@
    "source_tier": "主流媒体",
    "category": "中国与亚太",
    "region": "亚洲",
-   "published_at": "2026-12-29T16:47:55+00:00",
+   "published_at": "2026-12-29T16:47:56+00:00",
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 39.05
-  },
-  {
-   "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
-   "summary": "Saudi Arabia has not commented on the Iran-backed militia’s claims. The Yemeni government began an operation months ago to retake the city, Mokha, from the Houthis, with Saudi support.",
-   "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
-   "source": "The New York Times",
-   "source_tier": "主流媒体",
-   "category": "世界与经济",
-   "region": "中东",
-   "published_at": "2026-12-29T16:47:42+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 27.05
-  },
-  {
-   "title": "Why is Trump doubling down on the Monroe Doctrine now?",
-   "summary": "Trump imposed the presidential policy in justifying US strikes on Cuba.",
-   "url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2026-12-29T16:47:17+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 30.04
-  },
-  {
-   "title": "Russian attack on Ukraine kills three people",
-   "summary": "At least three people were killed and four injured in Russian attacks on Ukraine's Zaporizhzhia Tuesday morning.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "欧洲",
-   "published_at": "2026-12-29T16:44:59+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 30.0
-  },
-  {
-   "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-   "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
-   "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "欧洲",
-   "published_at": "2026-12-29T16:44:33+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 41.99
-  },
-  {
-   "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
-   "summary": "A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "中东",
-   "published_at": "2026-12-29T16:39:01+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 29.9
+   "heat": 29.95
   },
   {
    "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
@@ -861,7 +1575,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 26.75
+   "heat": 21.65
   },
   {
    "title": "Photography: An Obituary",
@@ -875,77 +1589,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T03:19:00.833771+00:00",
-   "heat": 22.73
-  },
-  {
-   "title": "普京称俄导弹“误入”芬兰领空且事件系“意外”",
-   "summary": "俄罗斯总统普京承认，上周一枚俄罗斯巡航导弹进入芬兰领空，但强调这是技术故障造成的“意外事件”。俄方还证实，一架俄罗斯军用运输机曾短暂侵犯芬兰领空。分析人士认为，莫斯科罕见承认失误，可能是为了避免与北约的紧张关系进一步升级。",
-   "url": "https://www.dw.com/zh/普京称俄导弹-误入-芬兰领空且事件系-意外/a-80316499?maca=chi-rss-chi-all-1127-rdf",
-   "source": "DW 德国之声中文",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "欧洲",
-   "published_at": "2026-12-29T16:19:00+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 29.57
-  },
-  {
-   "title": "Discount retailer Poundstretcher on brink of administration",
-   "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-   "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "全球",
-   "published_at": "2026-12-29T16:18:28+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 29.56
-  },
-  {
-   "title": "Rival leaders manoeuvre for power as Libya unity talks falter",
-   "summary": "Analysts say PM Dbeibah and eastern military chief Saddam Haftar are acting to strengthen their own power.",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "全球",
-   "published_at": "2026-12-29T16:15:34+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 29.51
-  },
-  {
-   "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
-   "summary": "For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival.",
-   "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
-   "source": "The New York Times",
-   "source_tier": "主流媒体",
-   "category": "社会与生活",
-   "region": "美洲",
-   "published_at": "2026-12-29T16:11:41+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 34.45
-  },
-  {
-   "title": "‘Sex Contracts’ Scandal Roils Colombia and Gustavo Petro",
-   "summary": "Mr. Petro denied exchanging government jobs for sex. The accusations come as a new conservative government targets opposition figures and critical journalists.",
-   "url": "https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html",
-   "source": "The New York Times",
-   "source_tier": "主流媒体",
-   "category": "世界与经济",
-   "region": "全球",
-   "published_at": "2026-12-29T16:06:49+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 26.37
+   "heat": 17.63
   },
   {
    "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
@@ -959,35 +1603,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 26.33
-  },
-  {
-   "title": "Finland boosts air defences after shooting down Russian missile",
-   "summary": "NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile.",
-   "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "欧洲",
-   "published_at": "2026-12-29T15:53:32+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 37.14
-  },
-  {
-   "title": "Chile orders Anglo American to clear spill residue at Los Bronces mine",
-   "summary": "Chile's environment regulator has also reaffirmed a work stoppage of operations at the site until January 15.",
-   "url": "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2026-12-29T15:52:50+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 29.13
+   "heat": 21.23
   },
   {
    "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
@@ -1001,21 +1617,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 26.13
-  },
-  {
-   "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
-   "summary": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
-   "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
-   "source": "The New York Times",
-   "source_tier": "主流媒体",
-   "category": "世界与经济",
-   "region": "中东",
-   "published_at": "2026-12-29T15:51:46+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 26.11
+   "heat": 21.03
   },
   {
    "title": "What did Hasina achieve by trying to enter Bangladesh?",
@@ -1029,49 +1631,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 29.1
-  },
-  {
-   "title": "Gaza photographer: Wedding photos become reminders of life cut short",
-   "summary": "Gaza photographer Lina al-Agha’s wedding photos have become memorials to lives cut short.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "中东",
-   "published_at": "2026-12-29T15:50:54+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 29.1
-  },
-  {
-   "title": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
-   "summary": "Tensions have risen as Iraq attempts to disarm powerful Iran-backed armed groups, including Kataib Hezbollah.",
-   "url": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "中东",
-   "published_at": "2026-12-29T15:32:13+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 28.79
-  },
-  {
-   "title": "Who decides which African stories gain global visibility?",
-   "summary": "As African literature reaches international audiences, a question remains: are African writers free to tell their stories on their own terms, or must they adapt them to meet foreign expectations?",
-   "url": "https://www.dw.com/en/who-decides-which-african-stories-gain-global-visibility/a-80313074?maca=en-rss-en-all-1573-rdf",
-   "source": "DW 德国之声",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "非洲",
-   "published_at": "2026-12-29T15:25:00+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 28.67
+   "heat": 28.0
   },
   {
    "title": "少一根充电线丢了冠军 赛方事后补改中文清单",
@@ -1085,21 +1645,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 28.67
-  },
-  {
-   "title": "Protests erupt across US against attack on Cuba",
-   "summary": "Protests erupt across US against attack on Cuba",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2026-12-29T15:07:20+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 28.37
+   "heat": 23.57
   },
   {
    "title": "德语媒体：中国对古巴的太阳能与债务援助，如何成为美国在拉美的地缘政治对手",
@@ -1113,77 +1659,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 28.27
-  },
-  {
-   "title": "AI黑客攻击后 中国政府要求企业提升网络安全",
-   "summary": "上周六《财新网》报道了中国首桩金融系统遭遇AI网络攻破的案例，本周二，中国公安部发布声明提出7项提升网络安全的措施。业内人士认为，中国的银行使用的是国产操作系统以及专用的计算机网络，遭受AI攻击的风险低于国外同行。",
-   "url": "https://www.dw.com/zh/ai黑客攻击后-中国政府要求企业提升网络安全/a-80316023?maca=chi-rss-chi-all-1127-rdf",
-   "source": "DW 德国之声中文",
-   "source_tier": "权威媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-29T14:59:00+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 28.24
-  },
-  {
-   "title": "Deaths rise to 17 from Bangladesh unrest over Hasina’s failed return",
-   "summary": "The ⁠death toll from violence around ousted Bangladeshi prime minister Sheikh Hasina’s failed return from India has risen to at least 17 people, authorities said on Tuesday, with a former national cricket captain among scores of arrests. The unrest, which spread across a quarter …",
-   "url": "https://www.scmp.com/news/asia/south-asia/article/3379713/deaths-rise-17-bangladesh-unrest-over-hasinas-failed-return",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-29T14:51:06+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 37.1
-  },
-  {
-   "title": "Hong Kong showcases heavy-lift cargo drones as part of low-altitude economy push",
-   "summary": "Hong Kong could start using heavy-lift drones to transport sewage sludge between outlying islands, as the city pushes ahead with developing its low-altitude economy. The city on Tuesday showcased trial flights of two types of unmanned aircraft under the government’s “regulatory s…",
-   "url": "https://www.scmp.com/news/hong-kong/transport/article/3379712/hong-kong-showcases-heavy-lift-cargo-drones-part-low-altitude-economy-push",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-29T14:50:10+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 25.09
-  },
-  {
-   "title": "Over 5,700 migrants died trying to reach Spain in 2026, aid group says",
-   "summary": "More than 5,700 migrants died trying to reach Spain this year, almost double the figure for 2025 as deaths on the Atlantic route from Gambia soared, a Spanish migration rights group said on Tuesday. Caminando Fronteras (Walking Borders) said the journey from west Africa to the Ca…",
-   "url": "https://www.scmp.com/news/world/europe/article/3379711/over-5700-migrants-died-trying-reach-spain-2026-aid-group-says",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "非洲",
-   "published_at": "2026-12-29T14:26:03+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 24.69
-  },
-  {
-   "title": "An 11-year-old takes Mongolia's highest Buddhist throne",
-   "summary": "Publicly identified only as A. Altannar, the boy was born in the United States. His recognition by the Dalai Lama carries diplomatic sensitivities for neighboring China.",
-   "url": "https://www.dw.com/en/an-11-year-old-takes-mongolia-s-highest-buddhist-throne/a-80314543?maca=en-rss-en-all-1573-rdf",
-   "source": "DW 德国之声",
-   "source_tier": "权威媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-29T14:14:00+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 31.49
+   "heat": 23.17
   },
   {
    "title": "Law Experts Condemn Strike on Cuba",
@@ -1197,7 +1673,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 24.44
+   "heat": 23.34
   },
   {
    "title": "‘Attacked from all sides’: inside the pricing tactics that betray American consumers",
@@ -1211,21 +1687,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 28.27
-  },
-  {
-   "title": "US strikes could leave Cuba leaning on China, but Beijing unlikely to take up arms",
-   "summary": "US military strikes and Washington’s blockade on Cuba’s economy could push Havana to seek a wider mix of civilian and emergency support from China, but Beijing is expected to respond through diplomacy and humanitarian channels rather than direct military involvement, according to…",
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3379692/us-strikes-could-leave-cuba-leaning-china-beijing-unlikely-take-arms",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-29T14:00:15+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 40.26
+   "heat": 19.17
   },
   {
    "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
@@ -1239,7 +1701,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 24.25
+   "heat": 19.15
   },
   {
    "title": "A new app tries to redefine your relationship with phone calls",
@@ -1253,7 +1715,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 24.25
+   "heat": 19.15
   },
   {
    "title": "PlayStation has been training AI on your personal data for months",
@@ -1267,21 +1729,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 24.21
-  },
-  {
-   "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
-   "summary": "China has warned of retaliation and Taiwan has hit back, as new US chip rules are set to take effect on January 1 .",
-   "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-29T13:49:17+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 35.07
+   "heat": 19.11
   },
   {
    "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
@@ -1295,35 +1743,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 23.84
-  },
-  {
-   "title": "MiniMax overhauls cybersecurity after AI systems repeatedly breach its defences",
-   "summary": "Chinese artificial intelligence developer MiniMax has overhauled its cybersecurity infrastructure after internal tests showed that AI systems were capable of repeatedly penetrating its defences, the company said on Monday. In a post on WeChat, the Shanghai-based company said its …",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-29T13:30:10+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 23.75
-  },
-  {
-   "title": "New helipad at Queen Mary Hospital could save time for critically ill patients",
-   "summary": "A rooftop helipad at the new clinical block of Hong Kong’s Queen Mary Hospital could cut travel times for emergency patients from outlying islands by at least a third, with the service expected to start in the third quarter of 2027. Ahead of the new block’s opening next month, sa…",
-   "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3379705/new-helipad-queen-mary-hospital-will-help-save-time-critically-ill-patients",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-29T13:12:28+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 23.46
+   "heat": 14.74
   },
   {
    "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
@@ -1337,7 +1757,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 31.27
+   "heat": 22.17
   },
   {
    "title": "I thought GTA VI would make me a criminal mastermind, not a birdwatcher | Harriet Mogie",
@@ -1351,7 +1771,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 23.27
+   "heat": 18.17
   },
   {
    "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
@@ -1365,21 +1785,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 27.26
-  },
-  {
-   "title": "‘More powerful than rare earths’: China has plenty of ways to hit back at the US",
-   "summary": "China has plenty of cards up its sleeve beyond rare earths in its rivalry with the US, including drug ingredients and power transformers, according to an academic who has worked as an adviser to Beijing. The expert on bilateral relations – who requested anonymity because of the s…",
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3379655/more-powerful-rare-earths-china-has-plenty-ways-hit-back-us",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-29T13:00:08+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 23.25
+   "heat": 18.16
   },
   {
    "title": "Claude’s office suite is a logical step toward workplace slopification",
@@ -1393,7 +1799,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 23.25
+   "heat": 18.15
   },
   {
    "title": "A guide to Congress’ big plans for Big Tech",
@@ -1407,49 +1813,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 23.25
-  },
-  {
-   "title": "Pope Leo welcomes new puppy with lion-like mane Max into his household",
-   "summary": "Pope Leo has welcomed a six-month-old Chow Chow puppy into his household, the Vatican reported on Tuesday, stressing that the dog is not the pontiff’s personal pet. The puppy, named Max, was given anonymously as a gift intended for the pope, who agreed to ‌let members of his staf…",
-   "url": "https://www.scmp.com/news/world/europe/article/3379704/pope-leo-welcomes-new-puppy-lion-mane-max-his-household",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-29T12:33:07+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 26.8
-  },
-  {
-   "title": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?",
-   "summary": "A sweeping US chip bill set to become law this week takes direct aim at China’s surging open-weight AI models, threatening to widen the technological gap with the US by up to nine months, even though analysts question how far Washington’s reach can extend. US President Donald Tru…",
-   "url": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-29T12:30:11+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 26.75
-  },
-  {
-   "title": "Washington bombs Cuba as allies run for diplomatic cover",
-   "summary": "I won’t write another column condemning US treatment of Cuba. Washington’s strikes on Cuba are so obviously criminal that condemning them would be like shooting fish in a barrel. The more interesting question is what America’s friends have said about it. Most answers have been a …",
-   "url": "https://www.scmp.com/opinion/world-opinion/article/3379617/washington-bombs-cuba-allies-run-diplomatic-cover",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "美洲",
-   "published_at": "2026-12-29T12:30:07+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 22.75
+   "heat": 18.15
   },
   {
    "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
@@ -1463,35 +1827,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 22.73
-  },
-  {
-   "title": "Hasina's failed return poses a dilemma for India",
-   "summary": "Former Bangladeshi PM Sheikh Hasina's attempted return to her country from India has put New Delhi's calculations under scrutiny, highlighting the challenges of balancing political interests and bilateral ties.",
-   "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-all-1573-rdf",
-   "source": "DW 德国之声",
-   "source_tier": "权威媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-29T12:24:00+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 33.65
-  },
-  {
-   "title": "德媒分析：中国对古巴的太阳能与债务援助，如何成为美国在拉美的地缘政治对手",
-   "summary": "特朗普政府周一对古巴首都哈瓦那扔下32颗炸弹后，德语媒体从各个角度关注了这个事件。人们担心古巴政治真空带来混乱，批评美国毫不掩饰帝国外交，以及揭示中国在华盛顿的后花园进行地缘政治投资。",
-   "url": "https://www.dw.com/zh/德媒分析：中国对古巴的太阳能与债务援助，如何成为美国在拉美的地缘政治对手/a-80313120?maca=chi-rss-chi-all-1127-rdf",
-   "source": "DW 德国之声中文",
-   "source_tier": "权威媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-29T12:15:00+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 25.5
+   "heat": 17.63
   },
   {
    "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
@@ -1505,35 +1841,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 26.4
-  },
-  {
-   "title": "王毅谴责美国空袭古巴 同时称中美关系具“历史性”",
-   "summary": "中国外交部长王毅谴责美国任意对古巴动武，但同时称今年是中美关系史上“历史性、标志性”的年份。路透社认为，这显示中国对古巴的支持有限。国际危机组织分析师杨晧暐说，空袭短期内不会显著改变北京对台湾的盘算。",
-   "url": "https://www.dw.com/zh/王毅谴责美国空袭古巴-同时称中美关系具-历史性/a-80312982?maca=chi-rss-chi-all-1127-rdf",
-   "source": "DW 德国之声中文",
-   "source_tier": "权威媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-29T12:04:00+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 25.32
-  },
-  {
-   "title": "王毅谴责美国空袭古巴 同时称中美关系具“历史性”",
-   "summary": "中国外交部长王毅谴责美国任意对古巴动武，但同时称今年是中美关系史上“历史性、标志性”的年份。路透社认为，这显示中国对古巴的支持有限。国际危机组织分析师杨晧暐说，空袭短期内不会显著改变北京对台湾的盘算。",
-   "url": "https://www.dw.com/zh/王毅谴责美国空袭古巴　同时称中美关系具-历史性/a-80312982?maca=chi-rss-chi-all-1127-rdf",
-   "source": "DW 德国之声中文",
-   "source_tier": "权威媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-29T12:04:00+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 25.32
+   "heat": 21.3
   },
   {
    "title": "What sets human consciousness apart from AI? - video",
@@ -1547,35 +1855,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 22.31
-  },
-  {
-   "title": "Matilda hospital hit by data breach, investigation under way",
-   "summary": "Hong Kong health authorities are investigating a data breach at Matilda International Hospital involving a system maintained by a third-party service provider as patients’ personal details and information about their spouses may have been compromised. The Department of Health sai…",
-   "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3379701/matilda-hospital-hit-data-breach-investigation-under-way",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-29T12:01:32+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 22.28
-  },
-  {
-   "title": "Man in Singapore to be charged over attack after stranger patted daughter’s head",
-   "summary": "A man in Singapore who is the husband of ex-opposition politician Nicole Seah will be charged on Wednesday after a video of him shoving a 73-year-old hawker stall owner who had patted the suspect’s daughter on the head ignited a fierce debate. The Singapore police said on Tuesday…",
-   "url": "https://www.scmp.com/week-asia/people/article/3379700/man-singapore-be-charged-over-attack-after-stranger-patted-daughters-head",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-29T12:00:35+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 22.26
+   "heat": 17.2
   },
   {
    "title": "Film Technica: Our top picks for the best films of 2026",
@@ -1589,21 +1869,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 26.26
-  },
-  {
-   "title": "How US strikes on Cuban port highlight defence supply chain risks for China",
-   "summary": "China should learn from the US attacks on Cuba by strengthening its national defence supply chains and finding ways to mobilise civilian industries to boost production capacity in an emergency, a military analyst has said. In a strike on Monday that drew global condemnation, US F…",
-   "url": "https://www.scmp.com/news/china/military/article/3379697/how-us-strikes-cuban-port-highlight-defence-supply-chain-risks-china",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-29T12:00:13+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 22.26
+   "heat": 21.16
   },
   {
    "title": "The movies we couldn’t stop talking about in 2026",
@@ -1617,7 +1883,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 22.25
+   "heat": 17.15
   },
   {
    "title": "Fact check: Old videos falsely linked to US attack on Cuba",
@@ -1631,7 +1897,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 25.1
+   "heat": 20.0
   },
   {
    "title": "5 global economic risks in 2027",
@@ -1645,7 +1911,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 24.95
+   "heat": 19.85
   },
   {
    "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
@@ -1659,7 +1925,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 24.71
+   "heat": 19.6
   },
   {
    "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
@@ -1673,7 +1939,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 41.6
+   "heat": 36.5
   },
   {
    "title": "Pope welcomes Chow Chow puppy Max to Vatican",
@@ -1687,21 +1953,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 28.58
-  },
-  {
-   "title": "2026中國年終回顧：高層反腐、習特會晤、經濟與就業",
-   "summary": "2026年，中國政壇掀起高層反腐風暴，中美關係在緩和與科技競爭之間拉鋸，經濟轉型面臨考驗。回顧中國這一年的重大事件，梳理政治、經濟與社會的關鍵變化。",
-   "url": "https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "source_tier": "权威媒体",
-   "category": "科技与科学",
-   "region": "全球",
-   "published_at": "2026-12-29T11:13:33+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T03:19:00.833771+00:00",
-   "heat": 24.48
+   "heat": 19.48
   },
   {
    "title": "BBC faces probe over claims £9m cuts could breach Welsh language standards",
@@ -1715,49 +1967,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 24.26
-  },
-  {
-   "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
-   "summary": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said. James Ree…",
-   "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-   "source": "The Guardian",
-   "source_tier": "主流媒体",
-   "category": "科技与科学",
-   "region": "欧洲",
-   "published_at": "2026-12-29T10:09:46+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 20.41
-  },
-  {
-   "title": "What to Know About Elizabeth Holmes’s New Legal Fight",
-   "summary": "The Theranos founder, seeking to have her fraud conviction thrown out, says prosecutors hid evidence. A judge takes up next steps on Tuesday.",
-   "url": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-theranos-court.html",
-   "source": "The New York Times",
-   "source_tier": "主流媒体",
-   "category": "科技与科学",
-   "region": "美洲",
-   "published_at": "2026-12-29T10:01:50+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T20:44:53.812965+00:00",
-   "heat": 20.28
-  },
-  {
-   "title": "What to Know About Elizabeth Holmes’s New Legal Fight",
-   "summary": "The Theranos founder, seeking to have her fraud conviction thrown out, says prosecutors hid evidence. A judge takes up next steps on Tuesday.",
-   "url": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmess-theranos-court.html",
-   "source": "The New York Times",
-   "source_tier": "主流媒体",
-   "category": "科技与科学",
-   "region": "美洲",
-   "published_at": "2026-12-29T10:01:50+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 20.28
+   "heat": 19.16
   },
   {
    "title": "‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea",
@@ -1771,7 +1981,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 24.28
+   "heat": 15.18
   },
   {
    "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
@@ -1785,7 +1995,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 20.25
+   "heat": 11.15
   },
   {
    "title": "In Memoriam 2026: The Musicians We Lost",
@@ -1799,7 +2009,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 20.25
+   "heat": 11.15
   },
   {
    "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
@@ -1813,7 +2023,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 20.25
+   "heat": 11.15
   },
   {
    "title": "What the first Muslim U.S. senator will mean to these American Muslims",
@@ -1827,7 +2037,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 16.25
+   "heat": 11.15
   },
   {
    "title": "Morning news brief",
@@ -1841,7 +2051,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 16.0
+   "heat": 10.9
   },
   {
    "title": "With Rebirth, former New Orleans Saint Steve Gleason celebrates life in the face of ALS",
@@ -1855,21 +2065,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 16.0
-  },
-  {
-   "title": "Berlin: Police locate illegal pyrotechnics warehouse",
-   "summary": "More than 130 kilograms of explosives were found in a Berlin flat as Germany is getting ready for New Year's Eve. The majority of Germans would support banning private use of pyrotechnics, a new poll found.",
-   "url": "https://www.dw.com/en/berlin-police-locate-illegal-pyrotechnics-warehouse/a-80311876?maca=en-rss-en-all-1573-rdf",
-   "source": "DW 德国之声",
-   "source_tier": "权威媒体",
-   "category": "科技与科学",
-   "region": "欧洲",
-   "published_at": "2026-12-29T09:30:00+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 22.75
+   "heat": 10.9
   },
   {
    "title": "How life changed for the people behind some of 2026's biggest online trends",
@@ -1883,7 +2079,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 22.48
+   "heat": 17.38
   },
   {
    "title": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
@@ -1897,21 +2093,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 18.4
-  },
-  {
-   "title": "Wildlife shelter to honour farmer",
-   "summary": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
-   "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "source_tier": "权威媒体",
-   "category": "科技与科学",
-   "region": "全球",
-   "published_at": "2026-12-29T08:11:52+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 21.45
+   "heat": 13.3
   },
   {
    "title": "Children in Yemen’s Sanaa live in fear of going to school",
@@ -1925,7 +2107,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 16.97
+   "heat": 11.87
   },
   {
    "title": "I travelled six hours a day by bus to watch my husband die",
@@ -1939,21 +2121,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T03:19:00.833771+00:00",
-   "heat": 20.43
-  },
-  {
-   "title": "'Fireball' meteor shower to end the year and start 2027",
-   "summary": "Sky watchers can expect a dazzling start to the new year as the Quadrantid meteor shower peaks between 3 and 4 January.",
-   "url": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "source_tier": "权威媒体",
-   "category": "科技与科学",
-   "region": "全球",
-   "published_at": "2026-12-29T07:06:39+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 24.36
+   "heat": 15.32
   },
   {
    "title": "Stories of Shakespeare theatre donors uncovered",
@@ -1967,21 +2135,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 20.34
-  },
-  {
-   "title": "Cushendun teenager joins project to save hometown coastline",
-   "summary": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
-   "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "source_tier": "权威媒体",
-   "category": "科技与科学",
-   "region": "全球",
-   "published_at": "2026-12-29T06:58:34+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 28.23
+   "heat": 15.24
   },
   {
    "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
@@ -1995,7 +2149,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 13.21
+   "heat": 8.11
   },
   {
    "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
@@ -2009,21 +2163,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 28.75
-  },
-  {
-   "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
-   "summary": "Heatwaves, fires and floods hit six continents, with El Nino only part of the story, according to a new climate report.",
-   "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "科技与科学",
-   "region": "全球",
-   "published_at": "2026-12-29T06:25:22+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 15.67
+   "heat": 19.65
   },
   {
    "title": "Jesse Eisenberg writing The Debut for Julianne Moore was 'dumb'",
@@ -2037,35 +2177,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 19.66
-  },
-  {
-   "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
-   "summary": "Issue will affect devices that rely on DTT services such as Freeview, still popular in areas with slow broadband Millions of televisions could stop working in 2038 because of two Y2K-style bugs in them. The devices that may be affected are those used to watch digital terrestrial …",
-   "url": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
-   "source": "The Guardian",
-   "source_tier": "主流媒体",
-   "category": "科技与科学",
-   "region": "欧洲",
-   "published_at": "2026-12-29T05:00:40+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 15.26
-  },
-  {
-   "title": "Best of 2026: Can red light masks really slow ageing? – podcast",
-   "summary": "Home red-light therapy devices have exploded in popularity as masks, body wraps and mittens promise to reduce wrinkles, redness and acne. But do the claims stack up, and what other benefits are scientists investigating? Ian Sample hears from his co-host, Madeleine Finlay, and the…",
-   "url": "https://www.theguardian.com/science/audio/2026/dec/29/best-of-2026-can-red-light-masks-really-slow-ageing-podcast",
-   "source": "The Guardian",
-   "source_tier": "主流媒体",
-   "category": "科技与科学",
-   "region": "全球",
-   "published_at": "2026-12-29T05:00:39+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 15.26
+   "heat": 14.56
   },
   {
    "title": "Samantha Morton says being in The Odyssey 'has changed my life'",
@@ -2079,7 +2191,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 18.19
+   "heat": 13.09
   },
   {
    "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
@@ -2093,21 +2205,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T03:30:56.826364+00:00",
-   "heat": 16.61
-  },
-  {
-   "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-   "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "source_tier": "权威媒体",
-   "category": "科技与科学",
-   "region": "美洲",
-   "published_at": "2026-12-29T02:49:28+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 16.08
+   "heat": 15.51
   },
   {
    "title": "How Canada is turning its cultural hits into a soft power play",
@@ -2121,7 +2219,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T03:19:00.833771+00:00",
-   "heat": 9.4
+   "heat": 6
   },
   {
    "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
@@ -2135,7 +2233,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T03:19:00.833771+00:00",
-   "heat": 5.46
+   "heat": 3
   },
   {
    "title": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
@@ -2146,104 +2244,6 @@
    "category": "社会与生活",
    "region": "欧洲",
    "published_at": "2026-12-28T22:39:54+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T03:19:00.833771+00:00",
-   "heat": 8.92
-  },
-  {
-   "title": "Cuba vows defiance after U.S. military strikes",
-   "summary": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
-   "source": "NPR",
-   "source_tier": "主流媒体",
-   "category": "社会与生活",
-   "region": "美洲",
-   "published_at": "2026-12-28T21:59:07+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T03:19:00.833771+00:00",
-   "heat": 20.24
-  },
-  {
-   "title": "Military analyst calls U.S. strikes on Cuba 'reckless'",
-   "summary": "NPR's Elissa Nadworny talks with Jennifer Kavanagh, senior fellow & director of military analysis at Defense Priorities, about the U.S. strikes on Cuba.",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless",
-   "source": "NPR",
-   "source_tier": "主流媒体",
-   "category": "社会与生活",
-   "region": "美洲",
-   "published_at": "2026-12-28T21:56:21+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T03:19:00.833771+00:00",
-   "heat": 8.19
-  },
-  {
-   "title": "Sir Tony Robinson to join EastEnders for special appearance",
-   "summary": "The actor and broadcaster said he \"felt completely at home\" on the set of the BBC soap.",
-   "url": "https://www.bbc.co.uk/news/articles/c65yyv74y2vqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "source_tier": "权威媒体",
-   "category": "社会与生活",
-   "region": "全球",
-   "published_at": "2026-12-28T20:00:02+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T12:24:50.564648+00:00",
-   "heat": 10
-  },
-  {
-   "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
-   "summary": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
-   "source": "NPR",
-   "source_tier": "主流媒体",
-   "category": "社会与生活",
-   "region": "美洲",
-   "published_at": "2026-12-28T19:34:09+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T03:19:00.833771+00:00",
-   "heat": 7
-  },
-  {
-   "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
-   "summary": "The Constitution gives Congress the authority to declare war. But it has often been hesitant to rein in presidents who expand their powers as \"commander in chief.\" A new congress could change that.",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-   "source": "NPR",
-   "source_tier": "主流媒体",
-   "category": "社会与生活",
-   "region": "美洲",
-   "published_at": "2026-12-28T19:30:58+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T03:19:00.833771+00:00",
-   "heat": 19
-  },
-  {
-   "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
-   "summary": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.",
-   "url": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
-   "source": "NPR",
-   "source_tier": "主流媒体",
-   "category": "社会与生活",
-   "region": "美洲",
-   "published_at": "2026-12-28T16:42:44+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-29T03:19:00.833771+00:00",
-   "heat": 3
-  },
-  {
-   "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-   "summary": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
-   "source": "NPR",
-   "source_tier": "主流媒体",
-   "category": "社会与生活",
-   "region": "欧洲",
-   "published_at": "2026-12-28T15:00:24+00:00",
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-29T03:19:00.833771+00:00",
