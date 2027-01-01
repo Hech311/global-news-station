@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T02:40:21.085504+00:00",
+ "generated_at": "2027-01-01T10:55:29.732720+00:00",
  "categories": [
   "信息差",
   "科技与科学",
@@ -10,60 +10,1264 @@
  "count": 160,
  "items": [
   {
-   "title": "印控克什米爾雪崩造成嚴重傷亡",
-   "summary": "一名部長表示，由於天氣條件極端惡劣，遺體搜索工作「面臨困難」。",
-   "url": "https://www.bbc.com/zhongwen/articles/cmqll6np17zgo/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "全球",
-   "published_at": "2027-01-01T02:36:29+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 33.94
-  },
-  {
-   "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
-   "summary": "Hawthorn star, 31, died this week after speedboat capsized on the Murray River Warning: This article contains references to an Indigenous Australian who has died Victoria police’s marine investigation unit will lead the inquiry examining the death of AFL player Jarman Impey in a …",
-   "url": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
+   "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+   "summary": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo has agreed to a one-month ceasefire with rebel groups in the country’s east, where conflict has made it harder to contain an outbrea…",
+   "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
    "source": "The Guardian",
    "source_tier": "主流媒体",
    "category": "世界与经济",
+   "region": "全球",
+   "published_at": "2027-01-01T10:45:20+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 30.83
+  },
+  {
+   "title": "Energy bills rise for millions as price cap jumps by 26%",
+   "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "全球",
+   "published_at": "2027-01-01T10:43:50+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 33.81
+  },
+  {
+   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+   "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
    "region": "美洲",
-   "published_at": "2027-01-01T02:26:31+00:00",
+   "published_at": "2027-01-01T10:41:37+00:00",
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 30.77
+   "heat": 49.77
   },
   {
-   "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-   "summary": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
-   "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+   "title": "Cambodia Says It Arrested a North Korean Cyber Scammer",
+   "summary": "North Korea has a vast network of cybercriminals operating around the world, but it is rare that any are caught by a foreign government.",
+   "url": "https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html",
+   "source": "The New York Times",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T10:41:08+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 30.76
+  },
+  {
+   "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
+   "summary": "Cuba has stressed that the US should respect Havana's sovereignty and international law.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
    "source": "Al Jazeera",
    "source_tier": "权威媒体",
    "category": "世界与经济",
    "region": "美洲",
-   "published_at": "2027-01-01T02:18:25+00:00",
+   "published_at": "2027-01-01T10:37:01+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 49.69
+  },
+  {
+   "title": "From champagne to jail: inside Singapore Changi Airport’s unruly passenger problem",
+   "summary": "As Singapore cements its reputation as one of the world’s most seamless aviation hubs, a string of outbursts at Changi Airport has thrust the treatment of frontline workers into the spotlight. On Tuesday, Australian Audra May Pettett, 56, was jailed for three weeks after she hurl…",
+   "url": "https://www.scmp.com/week-asia/people/article/3380076/champagne-jail-inside-singapore-changi-airports-unruly-passenger-problem",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "大洋洲",
+   "published_at": "2027-01-01T10:36:02+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 30.68
+  },
+  {
+   "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
+   "summary": "The Communist Control Act has rarely been used. Critics fear Trump might use it to target opponents on the left.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "美洲",
+   "published_at": "2027-01-01T10:31:00+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 53.59
+  },
+  {
+   "title": "Hong Kong’s 2026 mean temperature of 24.8 degrees ties 2024 as warmest year on record",
+   "summary": "Hong Kong’s annual mean temperature reached 24.8 degrees Celsius (76.6 Fahrenheit) in 2026, tying 2024 as the city’s warmest year since records began in 1884. The Hong Kong Observatory said on Friday that the figure made 2026 one of the warmest years on record. According to the f…",
+   "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3380074/hong-kongs-2026-mean-temperature-248-degrees-ties-2024-warmest-year-record",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "美洲",
+   "published_at": "2027-01-01T10:23:56+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 46.47
+  },
+  {
+   "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
+   "summary": "Drivers are being urged to consider whether their journeys are necessary before setting off.",
+   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "source_tier": "权威媒体",
+   "category": "科技与科学",
+   "region": "欧洲",
+   "published_at": "2027-01-01T10:15:18+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 37.33
+  },
+  {
+   "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
+   "summary": "Missile and drone attacks by the Houthi militia of Yemen have killed and wounded dozens of people in Riyadh, and left scars on towers. Life, by necessity, goes on.",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+   "source": "The New York Times",
+   "source_tier": "主流媒体",
+   "category": "世界与经济",
+   "region": "中东",
+   "published_at": "2027-01-01T10:08:46+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 30.22
+  },
+  {
+   "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+   "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "全球",
+   "published_at": "2027-01-01T10:06:43+00:00",
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 37.63
+   "heat": 53.19
   },
   {
-   "title": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official",
-   "summary": "Adam Forde swore repeatedly at referee Ruben Woolcock Taipans go down 104-83 to New Zealand Breakers Cairns head coach Adam Forde has been stood down by the club and is facing a lengthy NBL ban after being charged over his expletive-laden tirade against a referee. Forde lost the …",
-   "url": "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official",
+   "title": "New Year travellers stuck for over 10 hours as Cathay flight from Taipei delayed",
+   "summary": "A Cathay Pacific flight from Taipei to Hong Kong was delayed by more than 10 hours on Friday due to a technical issue, frustrating passengers travelling for the New Year holiday. Flight CX407, operated by a Boeing 777-300, was scheduled to depart Taiwan Taoyuan International Airp…",
+   "url": "https://www.scmp.com/news/hong-kong/transport/article/3380071/new-year-travellers-stuck-over-10-hours-cathay-flight-taipei-delayed",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T10:02:43+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 30.12
+  },
+  {
+   "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+   "summary": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.",
+   "url": "https://www.nytimes.com/2027/01/01/world/americas/despite-us-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump.html",
+   "source": "The New York Times",
+   "source_tier": "主流媒体",
+   "category": "世界与经济",
+   "region": "美洲",
+   "published_at": "2027-01-01T10:02:05+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 30.11
+  },
+  {
+   "title": "How AI is Changing Movies and TV, According to Christopher Nolan, the ‘South Park’ Creators and Others",
+   "summary": "We asked filmmakers, stars and executives, including Christopher Nolan, Matt Stone and Trey Parker, and Brit Marling, about the changes overtaking their industry.",
+   "url": "https://www.nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-executives.html",
+   "source": "The New York Times",
+   "source_tier": "主流媒体",
+   "category": "科技与科学",
+   "region": "美洲",
+   "published_at": "2027-01-01T10:00:40+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 30.09
+  },
+  {
+   "title": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
+   "summary": "Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.",
+   "url": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+   "source": "The New York Times",
+   "source_tier": "主流媒体",
+   "category": "世界与经济",
+   "region": "欧洲",
+   "published_at": "2027-01-01T10:00:38+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 30.09
+  },
+  {
+   "title": "How A.I. Coaxes Us to Turn Our Brains Off",
+   "summary": "The alarming consequences of offloading our cognitive tasks to machines.",
+   "url": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+   "source": "The New York Times",
+   "source_tier": "主流媒体",
+   "category": "科技与科学",
+   "region": "美洲",
+   "published_at": "2027-01-01T10:00:24+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 30.08
+  },
+  {
+   "title": "China ‘brave mother’ gathers local leads, alerts police to rescue son from Cambodia scam gang",
+   "summary": "A mother in eastern China has touched hearts across the internet after travelling alone to Cambodia four times over 520 days in search of her missing son. Zhu Youqing, who runs a flower shop with her husband in Shaoxing, Zhejiang province, reported her eldest son, Wu, missing in …",
+   "url": "https://www.scmp.com/news/people-culture/trending-china/article/3380053/china-brave-mother-gathers-local-leads-alerts-police-rescue-son-cambodia-scam-gang",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T10:00:20+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 30.08
+  },
+  {
+   "title": "Why China’s air force has turned to Russia to ease its tanker shortage",
+   "summary": "China’s reported purchase of Russian Il-78MK-90A aerial refuelling tankers could help the People’s Liberation Army address a tanker shortage as it seeks to extend its operational reach, according to military analysts. Defence publication Janes reported last week that the PLA Air …",
+   "url": "https://www.scmp.com/news/china/military/article/3380035/why-chinas-air-force-has-turned-russia-ease-its-tanker-shortage",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T10:00:17+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 30.08
+  },
+  {
+   "title": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
+   "summary": "New book highlights intense diplomacy and personalities behind declaration that drew line under Troubles The sentence had 52 words, with numerous sub-clauses, and is now largely forgotten despite saving lives and reshaping the history of Ireland and the United Kingdom. It was tuc…",
+   "url": "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever",
+   "source": "The Guardian",
+   "source_tier": "主流媒体",
+   "category": "世界与经济",
+   "region": "欧洲",
+   "published_at": "2027-01-01T10:00:15+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 30.08
+  },
+  {
+   "title": "Luxury rebound? Western brands face challenges from local peers, changing consumer habits",
+   "summary": "At the basement level of China World Mall, a luxury hub in downtown Beijing, hoardings cover the future store for Los Angeles yoga apparel brand Alo Yoga. The large space became vacant three months ago, following the closure of three adjacent luxury boutiques, Givenchy, Maison Ma…",
+   "url": "https://www.scmp.com/business/article/3378792/luxury-rebound-western-brands-face-challenges-local-peers-changing-consumer-habits",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T10:00:12+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 30.08
+  },
+  {
+   "title": "How Israeli Settlers and Soccer ‘Ultras’ Are Stoking Violent Protests",
+   "summary": "For three straight weeks, large demonstrations in Israel against the new government have descended into riots, with attacks on Arabs and clashes with the police.",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html",
+   "source": "The New York Times",
+   "source_tier": "主流媒体",
+   "category": "世界与经济",
+   "region": "中东",
+   "published_at": "2027-01-01T09:59:03+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 30.06
+  },
+  {
+   "title": "New Year protests erupt in Berlin over house evictions",
+   "summary": "Protests erupted in Berlin, Germany on New Year's Eve over the eviction of people from a long-running squatter site.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "欧洲",
+   "published_at": "2027-01-01T09:57:56+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 33.04
+  },
+  {
+   "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
+   "summary": "It is now illegal to sell tobacco products in the UK to anyone born on or after 1 January 2009.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "欧洲",
+   "published_at": "2027-01-01T09:41:06+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 32.76
+  },
+  {
+   "title": "英國18歲或以下終身禁煙令元旦日實施",
+   "summary": "從2027年元旦日起，英國任何年滿18歲的人士，今後都無法合法購買香煙或煙草，政府旨在以此培育無煙一代。",
+   "url": "https://www.bbc.com/zhongwen/articles/crz99yw1n3weo/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "全球",
+   "published_at": "2027-01-01T09:25:56+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 32.51
+  },
+  {
+   "title": "Ian Charleson: Who was the man who inspired acclaimed new film Elsinore?",
+   "summary": "Andrew Scott is gaining Oscar-buzz for his performance as the Edinburgh-born actor who died from a complication of Aids in 1990.",
+   "url": "https://www.bbc.co.uk/news/articles/cmrly355k56ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "source_tier": "权威媒体",
+   "category": "社会与生活",
+   "region": "全球",
+   "published_at": "2027-01-01T09:22:34+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 32.45
+  },
+  {
+   "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+   "summary": "The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority in Congress.",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
+   "source": "NPR",
+   "source_tier": "主流媒体",
+   "category": "社会与生活",
+   "region": "美洲",
+   "published_at": "2027-01-01T09:17:40+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 33.37
+  },
+  {
+   "title": "New year, new chapter",
+   "summary": "On this New Year's Day, StoryCorps presents two stories about beginnings.",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
+   "source": "NPR",
+   "source_tier": "主流媒体",
+   "category": "社会与生活",
+   "region": "美洲",
+   "published_at": "2027-01-01T09:17:05+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 25.36
+  },
+  {
+   "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+   "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+   "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "source_tier": "权威媒体",
+   "category": "科技与科学",
+   "region": "欧洲",
+   "published_at": "2027-01-01T09:03:55+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-31T14:22:32.789621+00:00",
+   "heat": 36.14
+  },
+  {
+   "title": "Morning news brief",
+   "summary": "Trump is weighing new attacks on Iran, Taiwan pushes back against Trump's remarks suggesting the island as a part of China, Federal planning commission votes to approve several of Trump's DC projects.",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief",
+   "source": "NPR",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T09:03:42+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 29.14
+  },
+  {
+   "title": "How royal authority became central to Malaysia’s Anwar-Umno rift",
+   "summary": "The deepening rift within Malaysia’s government has turned royal authority into a competing source of political legitimacy for Prime Minister Anwar Ibrahim and his embattled coalition partner Umno, complicating efforts to reconcile differences, analysts warn. In his New Year’s Ev…",
+   "url": "https://www.scmp.com/week-asia/politics/article/3380040/how-royal-authority-became-central-malaysias-anwar-umno-rift",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T09:00:18+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 29.08
+  },
+  {
+   "title": "Set small goals, start something new: how to make new year resolutions that stick, from the experts",
+   "summary": "Thinking of ringing the changes this year? Scientists advise on the best approaches With 2027 upon us, those hoping to make changes may be considering a new year resolution. We ask the experts how to make such goals – and stick to them. Continue reading...",
+   "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/how-to-make-new-year-resolutions-that-stick-experts-scientists",
+   "source": "The Guardian",
+   "source_tier": "主流媒体",
+   "category": "科技与科学",
+   "region": "全球",
+   "published_at": "2027-01-01T09:00:17+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 29.08
+  },
+  {
+   "title": "The iPhone is turning 20: share your memories",
+   "summary": "To mark 20 years since the unveiling of the iPhone, we’d like to hear your memories The iPhone was first unveiled by Steve Jobs in San Francisco on 9 January, 2007, and soon took over the world. More than three billion units have sold since its launch – and it’s not unlikely that…",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/the-iphone-is-turning-20-share-your-memories",
+   "source": "The Guardian",
+   "source_tier": "主流媒体",
+   "category": "科技与科学",
+   "region": "全球",
+   "published_at": "2027-01-01T09:00:16+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 29.08
+  },
+  {
+   "title": "2027 is shaping up as a pivotal year for Hong Kong politics: 5 things to watch",
+   "summary": "The year 2027 is shaping up to be consequential for Hong Kong’s politics, as the city not only commemorates the 30th anniversary of its return to Chinese rule but also holds both its next top leadership race and the municipal-level district council polls. Here are five things to …",
+   "url": "https://www.scmp.com/news/hong-kong/politics/article/3379996/2027-shaping-pivotal-year-hong-kong-politics-5-things-watch",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T09:00:12+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 41.08
+  },
+  {
+   "title": "New Year’s 2027: Celebrations Around the World",
+   "summary": "See how people across the globe ushered in the new year.",
+   "url": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+   "source": "The New York Times",
+   "source_tier": "主流媒体",
+   "category": "世界与经济",
+   "region": "全球",
+   "published_at": "2027-01-01T08:55:18+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2026-12-31T21:20:47.143925+00:00",
+   "heat": 29.0
+  },
+  {
+   "title": "Hong Kong caps 2026 with record 360 million passenger trips as arrivals jump 11%",
+   "summary": "Hong Kong registered a record high of more than 360 million inbound and outbound passenger trips in 2026 as visitor arrivals from outside mainland China grew 4 per cent despite a turbulent global environment. The Immigration Department said on Friday that total passenger traffic …",
+   "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3380054/hong-kong-caps-2026-record-360-million-passenger-trips-arrivals-jump-11",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T08:48:18+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 32.88
+  },
+  {
+   "title": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
+   "summary": "As rescue efforts continue, residents accuse the government of a slow response and abandoning people in remote areas.",
+   "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "全球",
+   "published_at": "2027-01-01T08:43:39+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 35.8
+  },
+  {
+   "title": "US raises tariffs on Canadian vehicles, auto parts",
+   "summary": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.",
+   "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf",
+   "source": "DW 德国之声",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "美洲",
+   "published_at": "2027-01-01T08:37:00+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 51.69
+  },
+  {
+   "title": "Israeli attacks in Gaza kill 14, including two children",
+   "summary": "The dead include seven members of the same family, who were cousins of a Gaza-based Al Jazeera correspondent.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "中东",
+   "published_at": "2027-01-01T08:36:29+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 31.68
+  },
+  {
+   "title": "歡迎2027！全球各地用煙火與希望迎接新年",
+   "summary": "隨著紐西蘭奧克蘭天空塔的煙火綻放，全球各地接力迎接2027年的到來。BBC中文整理了數個全球城市的跨年畫面，看看世界各地的人民是如何告別2026，迎接新的一年。",
+   "url": "https://www.bbc.com/zhongwen/articles/c6lyyglkr95mo/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "全球",
+   "published_at": "2027-01-01T08:32:28+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 31.62
+  },
+  {
+   "title": "Focusing on Ocean Park’s finances ignores its scientific potential",
+   "summary": "Hong Kong is hearing the wrong story about Ocean Park. Focusing too much on dollars and cents ignores the true value it can provide to the city. In March, a veterinary team at Ocean Park operated on a cownose ray whose stomach had ruptured. Scans showed foreign material in its bo…",
+   "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3379944/focusing-ocean-parks-finances-ignores-its-scientific-potential",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T08:30:09+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 28.58
+  },
+  {
+   "title": "From Havana: Cuba on edge amid fears of another US attack",
+   "summary": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "美洲",
+   "published_at": "2027-01-01T08:12:45+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 39.29
+  },
+  {
+   "title": "Iran to host foreign ministers of five nations for regional security talks",
+   "summary": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "美洲",
+   "published_at": "2027-01-01T08:07:19+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 31.2
+  },
+  {
+   "title": "China’s lifestyle app Rednote quietly makes AI push with Dots models",
+   "summary": "Rednote is best known as a Chinese lifestyle app for travel itineraries, health tips and shopping inspiration. But on Hugging Face, its open-source AI models have quietly amassed nearly 11 million downloads, making the Shanghai-based firm an unlikely participant in the global AI …",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T08:00:10+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 28.08
+  },
+  {
+   "title": "Over 1,300 fines issued for possession of alternative smoking products since ban",
+   "summary": "Hong Kong health authorities have issued more than 1,300 fixed penalty notices for the illegal possession of alternative smoking products, including vape pods and heat sticks, since a ban took effect in April last year. The Tobacco and Alcohol Control Office said on Friday that i…",
+   "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3380047/more-1300-fined-possessing-alternative-smoking-products-ban",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T07:58:09+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 28.04
+  },
+  {
+   "title": "‘Significant’ operation under way in WA as police hunt for allegedly armed man after person dies",
+   "summary": "Western Australian police are searching for Tristan Lemuel Archer, 37, in Wagin and Dumbleyung south of Perth Get our breaking news email , free app or daily news podcast An urgent police operation is under way to find an armed man suspected of assaulting two people, leaving one …",
+   "url": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
    "source": "The Guardian",
    "source_tier": "主流媒体",
    "category": "世界与经济",
    "region": "大洋洲",
-   "published_at": "2027-01-01T02:11:14+00:00",
+   "published_at": "2027-01-01T07:48:50+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 27.89
+  },
+  {
+   "title": "Hongkongers, mainland visitors mark New Year’s Day with rare PLA garrison visit",
+   "summary": "Hongkongers and mainland Chinese visitors have welcomed the new year by exploring a normally off-limits People’s Liberation Army (PLA) garrison compound, with many saying they relished a rare glimpse inside the military site. Families with children, elderly residents and young pe…",
+   "url": "https://www.scmp.com/news/hong-kong/politics/article/3380041/hongkongers-mainland-visitors-mark-new-years-day-rare-pla-garrison-visit",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T07:30:08+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 27.58
+  },
+  {
+   "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+   "summary": "Two-time NBA All-Star Wembanyama was devastating at the rim against the Hornets, throwing down half a dozen dunks.",
+   "url": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "全球",
+   "published_at": "2027-01-01T07:19:03+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 30.39
+  },
+  {
+   "title": "Trust hopes to return wild beavers to county in 2027",
+   "summary": "The Nottinghamshire Wildlife Trust says the project is moving forward thanks to crucial funding.",
+   "url": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "source_tier": "权威媒体",
+   "category": "科技与科学",
+   "region": "全球",
+   "published_at": "2027-01-01T07:14:50+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 30.32
+  },
+  {
+   "title": "Eisenkot is carrying on Netanyahu’s settlement project",
+   "summary": "Israel’s allies are rewarding a change in leadership without demanding a change in policy towards Palestinians.",
+   "url": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "中东",
+   "published_at": "2027-01-01T07:10:41+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 30.25
+  },
+  {
+   "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+   "summary": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "非洲",
+   "published_at": "2027-01-01T07:10:27+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 30.25
+  },
+  {
+   "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
+   "summary": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "非洲",
+   "published_at": "2027-01-01T07:08:24+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 38.22
+  },
+  {
+   "title": "Latin America’s failure to stand together on Cuba emboldens Trump",
+   "summary": "By acquiescing to US military interventionism, Latin American governments are putting their own sovereignty at risk.",
+   "url": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "美洲",
+   "published_at": "2027-01-01T07:06:38+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 30.19
+  },
+  {
+   "title": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
+   "summary": "Ali al-Zaidi's efforts to curb Iranian influence are straining relations with the parties that backed his appointment.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "中东",
+   "published_at": "2027-01-01T07:04:16+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 30.15
+  },
+  {
+   "title": "Death of doctor arrested over ‘poison’ liquor post revives rule-of-law debate in China",
+   "summary": "Tan Qindong, a former Chinese anaesthesiologist whose arrest over a social media post sparked nationwide discussions on the limits of police power and free speech, died on Monday. He was 47. Tan’s wife, Liu Xuan, wrote on social media on Tuesday that he had already spent weeks in…",
+   "url": "https://www.scmp.com/news/china/politics/article/3380027/death-doctor-arrested-over-poison-liquor-post-revives-rule-law-debate-china",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T07:00:14+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 27.08
+  },
+  {
+   "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+   "summary": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach Get our breaking news email , free app or daily news podcast Chemist Warehouse has revealed that about 4,300 customers in Australia a…",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+   "source": "The Guardian",
+   "source_tier": "主流媒体",
+   "category": "世界与经济",
+   "region": "大洋洲",
+   "published_at": "2027-01-01T06:58:16+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 39.05
+  },
+  {
+   "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
+   "summary": "Hezbollah supporters blocked major roads across Beirut and its southern suburbs.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "全球",
+   "published_at": "2027-01-01T06:48:22+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 29.88
+  },
+  {
+   "title": "Zheng Qinwen’s AI start-up investment; IShowSpeed visits Malaysia: SCMP’s 7 highlights",
+   "summary": "We have selected seven stories from this week’s news across Hong Kong, mainland China, the wider Asia region and beyond that resonated with our readers and shed light on topical issues. If you would like to see more of our reporting, please consider subscribing. 1. Chinese tennis…",
+   "url": "https://www.scmp.com/news/world/article/3380037/zheng-qinwens-ai-start-investment-ishowspeed-visits-malaysia-scmps-7-highlights",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T06:41:29+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 26.77
+  },
+  {
+   "title": "Meteor shower to light up sky",
+   "summary": "Meteor shower lights up sky",
+   "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "source_tier": "权威媒体",
+   "category": "科技与科学",
+   "region": "全球",
+   "published_at": "2027-01-01T06:39:03+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 33.73
+  },
+  {
+   "title": "廣州法院宣告恆大地產破產",
+   "summary": "去年8月，集團創始人許家印被深圳法院判處無期徒刑。是次再有旗下地產子公司被宣告破產，亦象徵該房地產巨頭帝國走向瓦解。",
+   "url": "https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "全球",
+   "published_at": "2027-01-01T06:25:28+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 29.5
+  },
+  {
+   "title": "Rescuers search for avalanche survivors in Kashmir where dozens are feared dead",
+   "summary": "Rescuers were searching through thick layers of snow Friday for survivors and bodies, a day after authorities in Indian-controlled Kashmir said at least 65 people were feared dead in an avalanche that buried a remote Himalayan village. Indian Army teams were working alongside res…",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3380034/rescuers-search-avalanche-survivors-kashmir-where-dozens-are-feared-dead",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T06:18:54+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 46.39
+  },
+  {
+   "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+   "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+   "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "美洲",
+   "published_at": "2027-01-01T06:13:43+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 41.3
+  },
+  {
+   "title": "Trump revives anti-communist Cold War law",
+   "summary": "US President Trump's revival of a rarely used anti-communist law has raised concerns over potential curbs on US political dissent. What critics called an attack on free speech, he said is a national security issue.",
+   "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-rdf",
+   "source": "DW 德国之声",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "美洲",
+   "published_at": "2027-01-01T06:10:00+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 41.24
+  },
+  {
+   "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
+   "summary": "Gabriel, tipped a future superstar, is expected to join Real Madrid's reserve team, which plays in the third division.",
+   "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "全球",
+   "published_at": "2027-01-01T06:02:08+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 29.11
+  },
+  {
+   "title": "Putin hails war effort as Russians wish for peace",
+   "summary": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "欧洲",
+   "published_at": "2027-01-01T06:01:15+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 29.1
+  },
+  {
+   "title": "美國為何禁止銷售中國汽車？",
+   "summary": "美國禁止中國汽車在美銷售至2042年，稱保護本土產業免於「滅絕級」威脅。北京批評保護主義，此舉或加劇美中關係緊張？",
+   "url": "https://www.bbc.com/zhongwen/articles/cv622jp56npzo/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "source_tier": "权威媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T06:00:16+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 29.08
+  },
+  {
+   "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+   "summary": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain’s economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new parliamentary commit…",
+   "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+   "source": "The Guardian",
+   "source_tier": "主流媒体",
+   "category": "科技与科学",
+   "region": "欧洲",
+   "published_at": "2027-01-01T06:00:11+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 26.08
+  },
+  {
+   "title": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
+   "summary": "This year has been tough for Turkey's LGBTQ+ people. Activists fear the situation will deteriorate in 2027, but they are braced for resistance.",
+   "url": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324?maca=en-rss-en-all-1573-rdf",
+   "source": "DW 德国之声",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "欧洲",
+   "published_at": "2027-01-01T06:00:00+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 29.08
+  },
+  {
+   "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
+   "summary": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, a spectacular start to the new year.",
+   "url": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "中国与亚太",
+   "region": "欧洲",
+   "published_at": "2027-01-01T05:59:38+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 33.07
+  },
+  {
+   "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+   "summary": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "欧洲",
+   "published_at": "2027-01-01T05:54:42+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 28.99
+  },
+  {
+   "title": "Germany's foreign policy bets on Ukraine and new alliances",
+   "summary": "Despite a few glimmers of hope, the German government continues to face major foreign policy challenges. Meanwhile, Germans are growing weary of war and crises.",
+   "url": "https://www.dw.com/en/germany-s-foreign-policy-bets-on-ukraine-and-new-alliances/a-80314125?maca=en-rss-en-all-1573-rdf",
+   "source": "DW 德国之声",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "欧洲",
+   "published_at": "2027-01-01T05:35:00+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 28.66
+  },
+  {
+   "title": "Hong Kong’s security remains priority on 30th year of return to Chinese rule: Paul Chan",
+   "summary": "Hong Kong will safeguard security across economic, financial and technological fronts with a prepare-for-the-worst mentality amid a complex and volatile external environment, while strengthening its role as the gateway between mainland China and the world, the city’s finance chie…",
+   "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3380028/hong-kongs-security-remains-priority-30th-year-return-chinese-rule-paul-chan",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T05:31:51+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 37.61
+  },
+  {
+   "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
+   "summary": "Latoya Fulupualasi Tonuia, 16, and Hajj Walid Akoumi, 66, died after jetski collision at Altona Beach in Victoria Get our breaking news email , free app or daily news podcast The mother of a 16-year-old girl killed by a jetski at a Melbourne beach this week has called for tougher…",
+   "url": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
+   "source": "The Guardian",
+   "source_tier": "主流媒体",
+   "category": "世界与经济",
+   "region": "全球",
+   "published_at": "2027-01-01T05:27:42+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 25.54
+  },
+  {
+   "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+   "summary": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president.",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+   "source": "NPR",
+   "source_tier": "主流媒体",
+   "category": "社会与生活",
+   "region": "美洲",
+   "published_at": "2027-01-01T05:22:10+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 33.44
+  },
+  {
+   "title": "India news: Race to find 34 people missing under snow in Kashmir",
+   "summary": "A massive avalanche struck Gund Gul Sheikh village in Kashmir's Gurez valley, with as many as 65 people feared killed. Rescue efforts are being hampered by heavy snowfall and poor visibility.",
+   "url": "https://www.dw.com/en/india-news-race-to-find-34-people-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-all-1573-rdf",
+   "source": "DW 德国之声",
+   "source_tier": "权威媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T05:22:00+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 32.44
+  },
+  {
+   "title": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
+   "summary": "Tesla showcases humanoid robots amid growing fears over AI-related job losses.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "科技与科学",
+   "region": "全球",
+   "published_at": "2027-01-01T05:17:12+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 28.36
+  },
+  {
+   "title": "習近平新年喊「祖國統一」 賴清德駁「台灣製造」非中國",
+   "summary": "2027新年來到，中國國家主席習近平發表賀詞呼籲「更多台灣同胞參與到兩岸和平發展和祖國統一大業」，對台措辭相較去年轉趨柔和；台灣總統賴清德則重申兩岸互不隸屬，追求民主不應被視為挑釁，並強調台灣製造與中國製造「千萬不可混為一談」。",
+   "url": "https://www.dw.com/zh/習近平新年喊「祖國統一」-賴清德駁「台灣製造」非中國/a-80329580?maca=chi-rss-chi-all-1127-rdf",
+   "source": "DW 德国之声中文",
+   "source_tier": "权威媒体",
+   "category": "世界与经济",
+   "region": "全球",
+   "published_at": "2027-01-01T05:16:00+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 28.34
+  },
+  {
+   "title": "What are the 5 Hong Kong IPOs highly anticipated this year?",
+   "summary": "Hong Kong’s IPO market has a backlog of more than 600 companies waiting to list, setting up a decisive test of investor appetite after a slowdown late last year. Analysts have said they expect listings to moderate and become more balanced as investors become more cautious about A…",
+   "url": "https://www.scmp.com/business/banking-finance/article/3379981/what-are-5-hong-kong-ipos-highly-anticipated-year",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "美洲",
+   "published_at": "2027-01-01T05:11:10+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 45.26
+  },
+  {
+   "title": "New blood or blockbusters? Experts differ over Hong Kong film fund review",
+   "summary": "The Hong Kong government should focus on nurturing young professionals in its review and reform of a fund supporting the film sector, experts have said, adding that the grants are vital to bringing new blood into the industry. However, other industry figures have called on offici…",
+   "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3380025/new-blood-or-blockbusters-experts-differ-over-hong-kong-film-fund-review",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "美洲",
+   "published_at": "2027-01-01T05:08:44+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 25.22
+  },
+  {
+   "title": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
+   "summary": "From the FIFA Women's World Cup to the World Athletics Championships, Al Jazeera picks the key tournaments to watch.",
+   "url": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "社会与生活",
+   "region": "全球",
+   "published_at": "2027-01-01T05:00:35+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 28.08
+  },
+  {
+   "title": "What’s the next step for Hong Kong as it grows into an offshore yuan hub?",
+   "summary": "As Hong Kong enters 2027 as the world’s leading offshore yuan hub, sustaining the city’s momentum will depend on whether it can evolve from a trade-settlement pool into a deep, self-sustaining investment market, analysts say. While corporate invoicing and borrowing continued to s…",
+   "url": "https://www.scmp.com/business/banking-finance/article/3380020/whats-next-step-hong-kong-it-grows-offshore-yuan-hub",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T05:00:12+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 29.08
+  },
+  {
+   "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+   "summary": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy rema…",
+   "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+   "source": "The Guardian",
+   "source_tier": "主流媒体",
+   "category": "科技与科学",
+   "region": "美洲",
+   "published_at": "2027-01-01T05:00:10+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 25.08
+  },
+  {
+   "title": "The year ahead: What the world can expect in 2027",
+   "summary": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+   "source": "NPR",
+   "source_tier": "主流媒体",
+   "category": "社会与生活",
+   "region": "美洲",
+   "published_at": "2027-01-01T05:00:00+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 25.08
+  },
+  {
+   "title": "California top court rejects Newsom bid to commute hundreds of death sentences",
+   "summary": "The California Supreme Court on Thursday denied Governor Gavin Newsom’s request to commute hundreds of death sentences in the state, according to a letter to the governor from its top judge. Newsom said in November he was commuting all death sentences across California to life im…",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3380021/california-top-court-rejects-newsom-bid-commute-hundreds-death-sentences",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T04:26:31+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 32.52
+  },
+  {
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "source_tier": "权威媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T04:10:27+00:00",
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 30.51
+   "heat": 47.25
+  },
+  {
+   "title": "‘Beginning of the end for smoking’: UK’s new cigarette ban takes effect",
+   "summary": "A new law enters into force Friday across the UK aiming to create a new generation of young adults who will never be legally allowed to buy cigarettes. In what health minister Yvette Cooper called a “historic milestone”, it becomes illegal for shops to sell cigarettes and tobacco…",
+   "url": "https://www.scmp.com/news/world/europe/article/3380019/beginning-end-smoking-uks-new-cigarette-ban-takes-effect",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "欧洲",
+   "published_at": "2027-01-01T04:03:42+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 24.14
+  },
+  {
+   "title": "What is the arts body China’s first lady Peng Liyuan helps lead?",
+   "summary": "Videos of attendees dancing after the latest national congress of the China Federation of Literary and Art Circles (CFLAC) went viral on Chinese social media last month, renewing curiosity about an organisation little known outside the Chinese cultural world but whose role extend…",
+   "url": "https://www.scmp.com/news/china/politics/article/3379958/what-arts-body-chinas-first-lady-peng-liyuan-helps-lead",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T04:00:17+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 24.08
+  },
+  {
+   "title": "North Korea’s Kim vows ‘all possible support’ for Putin – at what price?",
+   "summary": "Despite renewed pledges of solidarity, the scale of North Korea’s continued backing for Russia’s war in Ukraine in 2027 will hinge on what Moscow delivers in return, analysts say. In a New Year message to Russian President Vladimir Putin on Wednesday, North Korean leader Kim Jong…",
+   "url": "https://www.scmp.com/week-asia/politics/article/3380018/north-koreas-kim-vows-all-possible-support-putin-what-price",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T03:58:20+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 24.05
+  },
+  {
+   "title": "In 2007, Hong Kong bans indoor smoking in restaurants and workplaces – SCMP archive",
+   "summary": "This story was first published on January 1, 2007. No more butts... by Celine Sun and Ng Kang-chung Restaurants and pubs generally welcomed the smoking ban that kicked in at midnight (January 1, 2007), with owners dismissing concerns that their businesses would suffer. Some even …",
+   "url": "https://www.scmp.com/news/hong-kong/society/article/3378887/2007-hong-kong-bans-indoor-smoking-restaurants-and-workplaces-scmp-archive",
+   "source": "South China Morning Post",
+   "source_tier": "主流媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T03:15:06+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 23.33
+  },
+  {
+   "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+   "summary": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+   "source": "Al Jazeera",
+   "source_tier": "权威媒体",
+   "category": "中国与亚太",
+   "region": "亚洲",
+   "published_at": "2027-01-01T02:47:11+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 25.86
+  },
+  {
+   "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
+   "summary": "The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.",
+   "url": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "source_tier": "权威媒体",
+   "category": "社会与生活",
+   "region": "美洲",
+   "published_at": "2027-01-01T02:07:11+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 25.19
   },
   {
    "title": "Fate of viral pet tiger sparks debate in China after influencers give up ownership in Ukraine",
@@ -77,7 +1281,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 30.37
+   "heat": 18.11
   },
   {
    "title": "Pakistan says 18 soldiers killed in clashes with militants in flashpoint province",
@@ -91,7 +1295,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 34.36
+   "heat": 18.11
   },
   {
    "title": "Ambition, tragedy, reforms and the milestones that defined the year in Hong Kong",
@@ -105,7 +1309,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 34.34
+   "heat": 34.09
   },
   {
    "title": "Taiwan question and tech rivalry to test US-China ties in 2027, Wang Jisi warns",
@@ -119,7 +1323,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 30.34
+   "heat": 18.08
   },
   {
    "title": "Mainland Chinese woman dies after being hit by taxi in Hong Kong’s Wan Chai",
@@ -133,21 +1337,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 30.28
-  },
-  {
-   "title": "At least 60 dead after avalanche buries Kashmir village",
-   "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "全球",
-   "published_at": "2027-01-01T01:43:18+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 57.05
+   "heat": 22.03
   },
   {
    "title": "Why your hangover might feel especially bad - and food swaps to try today",
@@ -161,21 +1351,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T06:04:00.393855+00:00",
-   "heat": 37.05
-  },
-  {
-   "title": "Trump announces 15 percent tariff on copper imports to US",
-   "summary": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
-   "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2027-01-01T01:41:26+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 33.02
+   "heat": 28.8
   },
   {
    "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
@@ -189,35 +1365,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 33.98
-  },
-  {
-   "title": "Nigeria recalls UN ambassador over Cuba remarks",
-   "summary": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
-   "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2027-01-01T01:34:18+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 32.9
-  },
-  {
-   "title": "中風重生的蘇珊大媽：「我想演唱007電影主題曲」",
-   "summary": "這位蘇格蘭歌手中風後奇蹟般康復，令她重獲新生，並對抱有遠大的抱負。",
-   "url": "https://www.bbc.com/zhongwen/articles/ckg55qvd9062o/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "全球",
-   "published_at": "2027-01-01T01:33:20+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 32.88
+   "heat": 25.73
   },
   {
    "title": "飲食與情緒的科學：吃對東西真的能讓我們更開心嗎？",
@@ -231,7 +1379,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 32.88
+   "heat": 24.63
   },
   {
    "title": "How Hong Kong must combat rising sea levels and threat of inundation",
@@ -245,77 +1393,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 29.83
-  },
-  {
-   "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-   "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-   "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "全球",
-   "published_at": "2027-01-01T01:08:55+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 32.48
-  },
-  {
-   "title": "European leaders address war, economic challenges in New Year messages",
-   "summary": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
-   "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "欧洲",
-   "published_at": "2027-01-01T01:05:39+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 32.42
-  },
-  {
-   "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
-   "summary": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used…",
-   "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
-   "source": "The Guardian",
-   "source_tier": "主流媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2027-01-01T01:02:27+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 33.37
-  },
-  {
-   "title": "Betting on the Cuba strike: What we know",
-   "summary": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
-   "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2027-01-01T00:58:06+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 32.3
-  },
-  {
-   "title": "New Year’s 2027: Celebrations Around the World",
-   "summary": "See how people across the globe ushered in the new year.",
-   "url": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
-   "source": "The New York Times",
-   "source_tier": "主流媒体",
-   "category": "世界与经济",
-   "region": "全球",
-   "published_at": "2027-01-01T00:56:34+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 29.27
+   "heat": 17.58
   },
   {
    "title": "Kenya aid cuts deepen refugee hunger",
@@ -329,7 +1407,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 31.87
+   "heat": 19.62
   },
   {
    "title": "Hongkongers face wave of fee increases in 2027, from power to parking to bus fares",
@@ -343,63 +1421,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 28.83
-  },
-  {
-   "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
-   "summary": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
-   "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-   "source": "The New York Times",
-   "source_tier": "主流媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2027-01-01T00:21:33+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 40.69
-  },
-  {
-   "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
-   "summary": "Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour.",
-   "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2027-01-01T00:17:15+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 39.61
-  },
-  {
-   "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
-   "summary": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
-   "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2027-01-01T00:16:17+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 35.6
-  },
-  {
-   "title": "Danes brave icy North Sea for New Year’s Eve swim",
-   "summary": "Thousands gathered in Sondervig on Denmark's west coast for an annual New Year's Eve swim in the icy North Sea.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "全球",
-   "published_at": "2027-01-01T00:06:57+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 31.44
+   "heat": 16.58
   },
   {
    "title": "Lifelong smoking ban for under-18s starts in UK",
@@ -413,7 +1435,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 31.39
+   "heat": 23.13
   },
   {
    "title": "Beyond phishing: what the Maybank Singapore cyberattack reveals about banking risks",
@@ -427,105 +1449,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 28.33
-  },
-  {
-   "title": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options",
-   "summary": "Trump says ‘nothing imminent’ on Iran, accusing Tehran of ‘misbehaving’ as US officials weigh their next steps.",
-   "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2027-01-01T00:00:00+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 39.33
-  },
-  {
-   "title": "US stocks close out year with worst final trading day since 2015",
-   "summary": "US stocks closed out the year with their worst final trading day in more than a decade as investors assessed a fresh spate of inflation triggers, from soaring copper prices on new US tariffs to surging oil on a report of fresh military strikes on Iran. A spike in US Treasury yiel…",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3380006/us-stocks-close-out-year-worst-final-trading-day-2015",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "美洲",
-   "published_at": "2026-12-31T23:57:17+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 28.28
-  },
-  {
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "source_tier": "权威媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-31T23:49:15+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 47.15
-  },
-  {
-   "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
-   "summary": "Xi’s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-31T23:47:25+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 31.12
-  },
-  {
-   "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
-   "summary": "Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "全球",
-   "published_at": "2026-12-31T23:45:46+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 31.09
-  },
-  {
-   "title": "Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal",
-   "summary": "Ricardo Martinelli, who governed Panama from 2009 to 2014, was convicted in a case stemming from the Odebrecht corruption scandal.",
-   "url": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html",
-   "source": "The New York Times",
-   "source_tier": "主流媒体",
-   "category": "世界与经济",
-   "region": "全球",
-   "published_at": "2026-12-31T23:33:45+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 27.89
-  },
-  {
-   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-   "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade …",
-   "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-   "source": "The Guardian",
-   "source_tier": "主流媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2026-12-31T23:20:27+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 47.67
+   "heat": 16.08
   },
   {
    "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
@@ -539,21 +1463,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 31.6
-  },
-  {
-   "title": "Japan’s yen may finally rebound in 2027, but the US dollar could make it a bumpy ride",
-   "summary": "After losing more than 3.5 per cent against the US dollar in 2026, the Japanese yen could stage a recovery in 2027, according to analysts, although a hawkish US Federal Reserve and sustained strength in the American currency could keep it under pressure in the early months. A wid…",
-   "url": "https://www.scmp.com/economy/policy/article/3379939/japans-yen-may-finally-rebound-2027-us-dollar-could-make-it-bumpy-ride",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-31T23:00:15+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 27.33
+   "heat": 23.35
   },
   {
    "title": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
@@ -567,7 +1477,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 31.21
+   "heat": 26.96
   },
   {
    "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
@@ -581,357 +1491,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 43.17
-  },
-  {
-   "title": "Trump raises Canada auto tariffs to 35%, escalating trade tensions",
-   "summary": "US President Donald Trump on Thursday raised ⁠tariffs on Canadian passenger vehicles and automotive parts to 35 per cent from 25 per cent, the White House said, reigniting a simmering trade war with Canada, but stopping short of the doubling of tariffs he had previously threatene…",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3380005/trump-raises-canada-auto-tariffs-35-escalating-trade-tensions",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "美洲",
-   "published_at": "2026-12-31T22:50:16+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 43.17
-  },
-  {
-   "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-   "summary": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the e…",
-   "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-   "source": "The Guardian",
-   "source_tier": "主流媒体",
-   "category": "世界与经济",
-   "region": "欧洲",
-   "published_at": "2026-12-31T22:45:18+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 31.08
-  },
-  {
-   "title": "Trump taps EPA chief Zeldin as acting US ambassador to UN, replacing Waltz",
-   "summary": "US President Donald Trump announced on Thursday that Environmental Protection Agency Administrator Lee Zeldin will also serve as acting US ambassador to the United Nations, filling a post left vacant after Trump picked Mike Waltz to become White House press secretary. The Republi…",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3380004/trump-taps-epa-chief-zeldin-acting-us-envoy-un-replacing-mike-waltz",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "美洲",
-   "published_at": "2026-12-31T22:28:08+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 30.8
-  },
-  {
-   "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
-   "summary": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2026-12-31T22:27:48+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 33.79
-  },
-  {
-   "title": "The future of AI is in China, says computational psychologist Michal Kosinski",
-   "summary": "After over a decade in the US, computational social scientist Michal Kosinski has moved to Hong Kong to look under the bonnet of artificial intelligence – a tool he warns could be less controllable than nuclear weapons. Kosinski, who joined the University of Hong Kong Business Sc…",
-   "url": "https://www.scmp.com/news/china/science/article/3379912/future-ai-china-says-computational-psychologist-michal-kosinski",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-31T22:00:18+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 26.33
-  },
-  {
-   "title": "Trump says US working to get stranded Americans out of Cuba",
-   "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2026-12-31T21:46:27+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 37.1
-  },
-  {
-   "title": "India is happy to manufacture for the West – but it won’t cut China out",
-   "summary": "Over five days in December, India concluded a major trade deal with Canada, announced an interim deal with the United States and finalised a free-trade agreement with the European Union – the largest FTA for either side. And the West raised a glass to life after Chinese factories…",
-   "url": "https://www.scmp.com/opinion/asia-opinion/article/3379860/india-happy-manufacture-west-it-wont-cut-china-out",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-31T21:30:08+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 25.83
-  },
-  {
-   "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
-   "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "非洲",
-   "published_at": "2026-12-31T21:17:56+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 36.63
-  },
-  {
-   "title": "France’s Macron defends his record in last New Year speech: ‘history shall judge’",
-   "summary": "French President Emmanuel Macron said on Thursday history would judge his ⁠presidency, using his final New Year’s ⁠speech to analyse 10 years marked ⁠by some wins and even more setbacks. “Time shall pass, history shall judge,” Macron told French citizens in his 10th and final new…",
-   "url": "https://www.scmp.com/news/world/europe/article/3380001/frances-macron-defends-his-record-last-new-year-speech-history-shall-judge",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "欧洲",
-   "published_at": "2026-12-31T21:15:29+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 25.59
-  },
-  {
-   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-   "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-   "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2026-12-31T21:12:28+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 28.54
-  },
-  {
-   "title": "Islamic State Militants Behead 34 Catholics in Mozambique",
-   "summary": "An insurgent group in the country’s north has carried out several attacks on churches in recent weeks, according to church leaders.",
-   "url": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
-   "source": "The New York Times",
-   "source_tier": "主流媒体",
-   "category": "世界与经济",
-   "region": "全球",
-   "published_at": "2026-12-31T21:10:22+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 25.5
-  },
-  {
-   "title": "'The toughest year for Cubans' - BBC reports from Havana",
-   "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-   "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2026-12-31T21:09:02+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2027-01-01T02:40:21.064848+00:00",
-   "heat": 28.48
-  },
-  {
-   "title": "Pakistan: Dozens killed as Baloch rebels target army post",
-   "summary": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan.",
-   "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf",
-   "source": "DW 德国之声",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "欧洲",
-   "published_at": "2026-12-31T21:01:00+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 28.34
-  },
-  {
-   "title": "Lula excludes former environment minister from new cabinet",
-   "summary": "The Brazilian president said environmentalist Marina Silva was 'tired', an assessment she disputes.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2026-12-31T20:56:00+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 28.26
-  },
-  {
-   "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-   "summary": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
-   "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-   "source": "The New York Times",
-   "source_tier": "主流媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2026-12-31T20:51:03+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 25.18
-  },
-  {
-   "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-   "summary": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "全球",
-   "published_at": "2026-12-31T20:46:16+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 32.1
-  },
-  {
-   "title": "Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move",
-   "summary": "In a flurry of year-end moves this week, US President Donald Trump signed two key bills targeting China and imposed a fresh tariff on refined copper imports, as he seeks to protect America’s domestic industries. Marking one of the biggest shake-ups to American automotive policy i…",
-   "url": "https://www.scmp.com/news/us/economy-trade-business/article/3380000/trump-signs-two-key-bills-targeting-china-beijing-condemns-move",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-31T20:39:45+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 36.99
-  },
-  {
-   "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
-   "summary": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "全球",
-   "published_at": "2026-12-31T20:34:16+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 27.9
-  },
-  {
-   "title": "Gurez avalanche in Kashmir region reported days after it struck",
-   "summary": "Rescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-31T20:28:53+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 43.81
-  },
-  {
-   "title": "Trump says US working to get stranded Americans out of Cuba",
-   "summary": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted…",
-   "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-   "source": "The Guardian",
-   "source_tier": "主流媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2026-12-31T20:27:00+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 32.78
-  },
-  {
-   "title": "‘The Quiet American’ Is Popular Again, Even if America Has Changed",
-   "summary": "Readers in Vietnam and beyond are finding new lessons in Graham Greene’s novel about American intervention abroad. This time for a less innocent America.",
-   "url": "https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html",
-   "source": "The New York Times",
-   "source_tier": "主流媒体",
-   "category": "世界与经济",
-   "region": "美洲",
-   "published_at": "2026-12-31T20:22:43+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 24.71
-  },
-  {
-   "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-   "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "欧洲",
-   "published_at": "2026-12-31T20:15:31+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 35.59
-  },
-  {
-   "title": "Cities across the world are welcoming 2027",
-   "summary": "From fireworks over Sydney Harbour to ringing bells in Japan, people are celebrating the arrival of 2027.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-31T20:14:31+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 27.57
-  },
-  {
-   "title": "5 years on, Chinese graduate’s killing in Chicago still unresolved: ‘I often dream of him’",
-   "summary": "Li Rong still pictures her son’s smiling, youthful face as it was when she last saw him before he left China to study in the United States. Nowadays, when she hears about his classmates’ weddings, she thinks about how he might have been married by now, perhaps even a father. “It …",
-   "url": "https://www.scmp.com/news/us/article/3379999/i-often-dream-him-5-years-chinese-graduates-killing-chicago-still-unresolved",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-31T20:03:41+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 24.39
-  },
-  {
-   "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
-   "summary": "At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community.",
-   "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
-   "source": "The New York Times",
-   "source_tier": "主流媒体",
-   "category": "世界与经济",
-   "region": "全球",
-   "published_at": "2026-12-31T20:02:29+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 40.37
+   "heat": 34.92
   },
   {
    "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
@@ -945,35 +1505,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 27.22
-  },
-  {
-   "title": "Cuba opposition leader released after 57-hour detention, NGO says",
-   "summary": "Cuban authorities have moved dissident Cuesta Morua from detention to indefinite house arrest, according to NGO.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "全球",
-   "published_at": "2026-12-31T19:42:42+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 27.04
-  },
-  {
-   "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
-   "summary": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "中东",
-   "published_at": "2026-12-31T19:25:01+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 26.74
+   "heat": 14.97
   },
   {
    "title": "What made California storms bad enough to postpone the Rose Parade",
@@ -987,21 +1519,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 35.74
-  },
-  {
-   "title": "Could the war in Sudan spread beyond its borders?",
-   "summary": "Tensions between Khartoum and Addis Ababa are surging.",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "世界与经济",
-   "region": "非洲",
-   "published_at": "2026-12-31T19:24:50+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 26.74
+   "heat": 23.49
   },
   {
    "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
@@ -1015,7 +1533,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 30.52
+   "heat": 18.26
   },
   {
    "title": "FCC approves second US data centre project in space",
@@ -1029,7 +1547,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 26.42
+   "heat": 14.16
   },
   {
    "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
@@ -1043,35 +1561,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 23.41
-  },
-  {
-   "title": "India's space start-ups struggle to lift off commercially",
-   "summary": "A growing start-up sector and rising investment have yet to make India a major force in the global space market.",
-   "url": "https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929?maca=en-rss-en-all-1573-rdf",
-   "source": "DW 德国之声",
-   "source_tier": "权威媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-31T18:22:00+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 25.69
-  },
-  {
-   "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
-   "summary": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
-   "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-31T18:20:35+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 45.67
+   "heat": 11.16
   },
   {
    "title": "Nick Park, Shirley Ballas and Lando Norris lead New Year Honours list",
@@ -1085,7 +1575,21 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-30T23:31:51.372037+00:00",
-   "heat": 25.53
+   "heat": 17.28
+  },
+  {
+   "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+   "summary": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027. Calls from 90% of its 10,000 phone boxes will require no …",
+   "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+   "source": "The Guardian",
+   "source_tier": "主流媒体",
+   "category": "科技与科学",
+   "region": "欧洲",
+   "published_at": "2026-12-31T18:09:38+00:00",
+   "why_it_matters": null,
+   "opportunity": null,
+   "first_seen": "2027-01-01T10:55:29.719888+00:00",
+   "heat": 14.24
   },
   {
    "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
@@ -1099,7 +1603,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 25.35
+   "heat": 21.1
   },
   {
    "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
@@ -1113,7 +1617,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 49.22
+   "heat": 36.97
   },
   {
    "title": "2026 was the year that AI became impossible to ignore",
@@ -1127,21 +1631,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 21.84
-  },
-  {
-   "title": "World welcomes 2027 with fireworks and fanfare",
-   "summary": "New Zealand and Australia welcomed 2027 with spectacular fireworks, kicking off New Year’s celebrations around the globe amid heightened security and hopes for a more peaceful year. Fireworks in Auckland showcased the city’s iconic Sky Tower, while Sydney celebrated with its bigg…",
-   "url": "https://www.scmp.com/news/world/article/3379995/fireworks-australia-and-new-zealand-world-welcomes-2027",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "大洋洲",
-   "published_at": "2026-12-31T17:29:24+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 21.82
+   "heat": 13.59
   },
   {
    "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
@@ -1155,7 +1645,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 21.74
+   "heat": 13.49
   },
   {
    "title": "What’s next for the global economy in 2027?",
@@ -1169,21 +1659,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 20.33
-  },
-  {
-   "title": "Yacht catches fire off Hong Kong’s Kwun Tong before New Year’s Eve fireworks",
-   "summary": "A yacht caught fire less than an hour before Hong Kong’s New Year’s Eve fireworks display over Victoria Harbour, with 14 people evacuated. Police received multiple reports at about 11.30pm on Thursday about a burning boat off Kwun Tong Public Pier. Firefighters and marine police …",
-   "url": "https://www.scmp.com/news/hong-kong/society/article/3379992/yacht-catches-fire-hong-kongs-kwun-tong-new-years-eve-fireworks",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-31T16:59:21+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 25.32
+   "heat": 12.08
   },
   {
    "title": "Wildcats breed in England for first time in a century",
@@ -1197,7 +1673,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 23.84
+   "heat": 15.59
   },
   {
    "title": "Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions",
@@ -1211,21 +1687,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T06:04:00.393855+00:00",
-   "heat": 20.61
-  },
-  {
-   "title": "Adventist Hospital breach larger than thought as 646,000 and 965,000 records hit",
-   "summary": "Hong Kong Adventist Hospital has revealed that a data breach reported last month was far larger than first thought, spanning two hospitals and compromising personal data for 646,000 people at one site and 965,000 at the other. The Health Bureau said it was highly concerned about …",
-   "url": "https://www.scmp.com/news/hong-kong/society/article/3379990/adventist-hospital-breach-larger-thought-646000-and-965000-records-hit",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-31T16:08:36+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 20.47
+   "heat": 12.36
   },
   {
    "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
@@ -1239,7 +1701,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 20.08
+   "heat": 11.83
   },
   {
    "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
@@ -1253,35 +1715,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 19.96
-  },
-  {
-   "title": "陈吉宁、王忠林等被罢免人大代表资格",
-   "summary": "中国全国人大常委会12月31日发布公告，宣布前上海市委书记陈吉宁、前湖北省委书记王忠林等6人的全国人大代表资格终止。陈吉宁曾被视为有望晋升中共政治局常委的人选之一，今年11月被宣布接受调查。",
-   "url": "https://www.dw.com/zh/陈吉宁、王忠林等被罢免人大代表资格/a-80326908?maca=chi-rss-chi-all-1127-rdf",
-   "source": "DW 德国之声中文",
-   "source_tier": "权威媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-31T15:18:00+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 22.63
-  },
-  {
-   "title": "Why has the US banned Chinese cars?",
-   "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
-   "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "source_tier": "权威媒体",
-   "category": "中国与亚太",
-   "region": "美洲",
-   "published_at": "2026-12-31T15:16:36+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 22.6
+   "heat": 11.71
   },
   {
    "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
@@ -1295,7 +1729,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-30T23:31:51.372037+00:00",
-   "heat": 22.29
+   "heat": 14.03
   },
   {
    "title": "告别动荡的2026 世界盼望和平",
@@ -1309,21 +1743,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 22.16
-  },
-  {
-   "title": "‘No war, no peace’? Iran braces for status quo even as renewed fighting looms",
-   "summary": "Iran is preparing for two more years of “no war, no peace” during the remainder of President Donald Trump’s term as it seeks to weaken the US capacity to resume large-scale hostilities, according to a regional security analyst. The fragile stalemate between the two combatants cou…",
-   "url": "https://www.scmp.com/week-asia/politics/article/3379989/no-war-no-peace-iran-braces-status-quo-even-renewed-fighting-looms",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "美洲",
-   "published_at": "2026-12-31T14:45:56+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 19.09
+   "heat": 13.91
   },
   {
    "title": "The world celebrates Beethoven's bicentennial",
@@ -1337,7 +1757,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 22.08
+   "heat": 13.83
   },
   {
    "title": "Why the synthesizer is the 2027 Instrument of the Year",
@@ -1351,63 +1771,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 22.08
-  },
-  {
-   "title": "What do the US military’s 2026 advances mean for its arms race with China?",
-   "summary": "From its first long-range hypersonic missile battery to a live-fire uncrewed combat aircraft test, the US advanced several marquee conventional military programmes in 2026 that could affect the military balance between Washington and Beijing. The year also saw US Marines on Okina…",
-   "url": "https://www.scmp.com/news/china/military/article/3379954/what-do-us-militarys-2026-advances-mean-its-arms-race-china",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-31T14:30:07+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 18.83
-  },
-  {
-   "title": "China accused of crackdown on unofficial Christian groups in 2026",
-   "summary": "Guardian review of data from church and rights groups reveals raids and arrests across the country China has been accused by rights organisations and churches of steadily pursuing a crackdown on unregistered Christian groups throughout 2026, with services raided and dozens of peo…",
-   "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
-   "source": "The Guardian",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-31T14:18:30+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 18.64
-  },
-  {
-   "title": "In New Year’s speech, Xi focuses China on key Communist Party congress",
-   "summary": "President Xi Jinping applauded China for its economic resilience, pointed ahead to the Communist Party’s national congress and called for all-out efforts to build a “world-class military” in his annual televised New Year’s address on Thursday. Xi noted that the party would hold i…",
-   "url": "https://www.scmp.com/news/china/politics/article/3379986/new-years-speech-xi-focuses-china-key-communist-party-congress",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-31T14:12:02+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 18.53
-  },
-  {
-   "title": "女律师被指受命接近美外交官 美司法部展开调查",
-   "summary": "美国司法部正在调查一名曾供职于美国顶级律所的中国籍女律师。她被指受中国情报机构指使，与美国驻北京外交官发展关系。目前没有公开的刑事指控。律所说，没有信息显示客户是她的目标；中国外交部说“不了解有关情况”。",
-   "url": "https://www.dw.com/zh/女律师被指受命接近美外交官-美司法部展开调查/a-80326185?maca=chi-rss-chi-all-1127-rdf",
-   "source": "DW 德国之声中文",
-   "source_tier": "权威媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-31T14:01:00+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 21.34
+   "heat": 13.83
   },
   {
    "title": "Photography: An Obituary",
@@ -1421,63 +1785,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 14.33
-  },
-  {
-   "title": "Ocean Park separates panda Ying Ying from her twin cubs after she pushes one away",
-   "summary": "Hong Kong’s Ocean Park has temporarily separated twin giant panda cubs from their mother after online footage showed her growling at and swatting one of them, appearing to push it away. The theme park in Wong Chuk Hang said on Thursday that adult “Ying Ying” had behaved different…",
-   "url": "https://www.scmp.com/news/hong-kong/society/article/3379984/ocean-park-separates-panda-ying-ying-her-twin-cubs-after-she-pushes-one-away",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "欧洲",
-   "published_at": "2026-12-31T13:40:14+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 18.0
-  },
-  {
-   "title": "‘Rice of electronics’ faces mixed fortunes in 2027 as AI server demand grows",
-   "summary": "A tiny but essential component known as the “rice of the electronics industry” is set for a tale of two markets in 2027, as growing demand from AI servers offsets a decline in everyday gadgets, according to research firm TrendForce. Global shipment volumes of multilayer ceramic c…",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3379974/rice-electronics-faces-mixed-fortunes-2027-ai-server-demand-grows",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-31T13:30:09+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 17.83
-  },
-  {
-   "title": "Protests rock Indian city over ‘AI-generated exam paper’",
-   "summary": "Hundreds of aspiring teachers are protesting in India's Prayagraj over allegations of AI-generated question papers.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-31T13:28:29+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 16.8
-  },
-  {
-   "title": "Ex-lawmaker Lo Wai-kwok takes the reins of Hong Kong’s new building maintenance body",
-   "summary": "A former lawmaker for the engineering sector will take the reins of a new Hong Kong government body set up to support owners in renovating their buildings under an overhaul triggered by the deadly Tai Po fire in November 2025. The Development Bureau announced on Thursday that Lo …",
-   "url": "https://www.scmp.com/news/hong-kong/society/article/3379978/ex-lawmaker-lo-wai-kwok-takes-reins-hong-kongs-new-building-maintenance-body",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-31T13:02:55+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 13.38
+   "heat": 6.08
   },
   {
    "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
@@ -1491,7 +1799,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 17.34
+   "heat": 9.09
   },
   {
    "title": "Tour Bus Crash in Turkey Kills at Least 23",
@@ -1505,7 +1813,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 25.33
+   "heat": 17.08
   },
   {
    "title": "2026: a year in art on The Verge",
@@ -1519,63 +1827,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 13.33
-  },
-  {
-   "title": "德语媒体：特朗普牺牲台湾 德国无力应对",
-   "summary": "2026年行将落幕，台海安全却再添变数。德国《焦点》周刊认为，特朗普为了美国自身利益而牺牲台湾，却又不希望台海爆发战争。瑞士媒体则指出，美国对古巴动武可能削弱华盛顿在台湾问题上的可信度，加剧台海局势的不确定性。",
-   "url": "https://www.dw.com/zh/德语媒体：特朗普牺牲台湾-德国无力应对/a-80325645?maca=chi-rss-chi-all-1127-rdf",
-   "source": "DW 德国之声中文",
-   "source_tier": "权威媒体",
-   "category": "中国与亚太",
-   "region": "欧洲",
-   "published_at": "2026-12-31T12:52:00+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 20.19
-  },
-  {
-   "title": "豪猪法案生效 对台140亿美元军售仍待批",
-   "summary": "美国总统特朗普签署“豪猪法案”，简化对台军售程序，使台湾在部分军售审批中享有与北约成员国同等的待遇。不过，这并不意味着特朗普已经批准搁置数月、价值约140亿美元的新一批对台军售。",
-   "url": "https://www.dw.com/zh/豪猪法案生效-对台140亿美元军售仍待批/a-80325269?maca=chi-rss-chi-all-1127-rdf",
-   "source": "DW 德国之声中文",
-   "source_tier": "权威媒体",
-   "category": "中国与亚太",
-   "region": "美洲",
-   "published_at": "2026-12-31T12:48:00+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 20.13
-  },
-  {
-   "title": "Man shoots dead girl, 9, in Hungary, shocking nation",
-   "summary": "A man suspected of posting racist threats on social media shot dead a nine-year-old Roma girl in a village in western Hungary, Prime Minister Peter Magyar said on Thursday, describing the attack as “incomprehensible” and a tragedy for all Hungarians. Hungary’s largest ‌ethnic min…",
-   "url": "https://www.scmp.com/news/world/europe/article/3379980/man-shoots-dead-girl-9-hungary-shocking-nation",
-   "source": "South China Morning Post",
-   "source_tier": "主流媒体",
-   "category": "中国与亚太",
-   "region": "亚洲",
-   "published_at": "2026-12-31T12:34:45+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 16.91
-  },
-  {
-   "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-   "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
-   "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "source_tier": "权威媒体",
-   "category": "科技与科学",
-   "region": "欧洲",
-   "published_at": "2026-12-31T12:34:04+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 19.9
+   "heat": 5.08
   },
   {
    "title": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
@@ -1589,7 +1841,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 15.81
+   "heat": 7.56
   },
   {
    "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
@@ -1603,7 +1855,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 16.72
+   "heat": 12.46
   },
   {
    "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
@@ -1617,7 +1869,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 16.34
+   "heat": 4.09
   },
   {
    "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
@@ -1631,7 +1883,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 16.34
+   "heat": 8.09
   },
   {
    "title": "The best cars Ars Technica drove in 2026",
@@ -1645,7 +1897,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 16.33
+   "heat": 8.08
   },
   {
    "title": "2026’s biggest power play",
@@ -1659,7 +1911,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 16.33
+   "heat": 8.08
   },
   {
    "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
@@ -1673,7 +1925,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 16.33
+   "heat": 8.08
   },
   {
    "title": "Mohamed Salah Avenue: Mayor defends call to rename street after footballer",
@@ -1687,7 +1939,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 14.85
+   "heat": 6.6
   },
   {
    "title": "Yellow weather warning for icy surfaces across NI on NYE",
@@ -1701,7 +1953,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 18.67
+   "heat": 10.41
   },
   {
    "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
@@ -1715,7 +1967,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 18.47
+   "heat": 10.22
   },
   {
    "title": "A moonshot, a remarkable cow and a real-life Spider-Man: the feel-good moments of 2026 – video",
@@ -1729,7 +1981,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 15.45
+   "heat": 7.2
   },
   {
    "title": "New year flu surge possible after Christmas meet-ups, despite fall in cases",
@@ -1743,7 +1995,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 18.18
+   "heat": 10
   },
   {
    "title": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
@@ -1757,7 +2009,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 14.34
+   "heat": 7
   },
   {
    "title": "The musicians you need to know in 2027: D’Leesa, the ‘soft sapphic soul’ star breaking out of her bedroom",
@@ -1771,7 +2023,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 14.34
+   "heat": 7
   },
   {
    "title": "4 tiny tweaks to help you get back into an old hobby",
@@ -1785,7 +2037,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 14.33
+   "heat": 3
   },
   {
    "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
@@ -1799,7 +2051,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 14.33
+   "heat": 3
   },
   {
    "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
@@ -1813,7 +2065,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 26.28
+   "heat": 15
   },
   {
    "title": "Morning news brief",
@@ -1827,7 +2079,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 10.14
+   "heat": 7
   },
   {
    "title": "Books to look out for in 2027 – fiction",
@@ -1841,7 +2093,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 13.34
+   "heat": 7
   },
   {
    "title": "Scientists taking ingenious steps in search for aliens",
@@ -1855,7 +2107,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 12.34
+   "heat": 7
   },
   {
    "title": "‘I’ve spent a good portion of my life seeking out the particular ecstasy of Philip Glass’s music’",
@@ -1869,7 +2121,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 12.34
+   "heat": 7
   },
   {
    "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
@@ -1883,7 +2135,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 14.21
+   "heat": 10
   },
   {
    "title": "Astronaut wants to inspire more girls into space",
@@ -1897,7 +2149,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 13.57
+   "heat": 10
   },
   {
    "title": "What hit the headlines in Sussex this year?",
@@ -1911,21 +2163,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 13.55
-  },
-  {
-   "title": "How heatwaves are causing mass fish deaths",
-   "summary": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?",
-   "url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "source_tier": "权威媒体",
-   "category": "科技与科学",
-   "region": "全球",
-   "published_at": "2026-12-31T06:10:39+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 13.5
+   "heat": 14
   },
   {
    "title": "'Dehumanising' - Blood cancer patients isolate for weeks with just a commode",
@@ -1939,7 +2177,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-30T23:31:51.372037+00:00",
-   "heat": 13.47
+   "heat": 10
   },
   {
    "title": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
@@ -1953,35 +2191,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-30T23:31:51.372037+00:00",
-   "heat": 13.39
-  },
-  {
-   "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
-   "summary": "The rapid march of technology is fuelled by something no one has yet solved: human desire. Here are some of the ways that may play out As a science-fiction writer with a background in tech , I pay close attention to predictions about AI. Some of them strike me as sci-fi. Others s…",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
-   "source": "The Guardian",
-   "source_tier": "主流媒体",
-   "category": "科技与科学",
-   "region": "全球",
-   "published_at": "2026-12-31T06:00:42+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 10.34
-  },
-  {
-   "title": "AI in 2027: What experts and investment banks predict",
-   "summary": "AI spending is set to keep surging in 2027, with more AI agents at work and bigger security threats.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss",
-   "source": "Al Jazeera",
-   "source_tier": "权威媒体",
-   "category": "科技与科学",
-   "region": "全球",
-   "published_at": "2026-12-31T05:52:50+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T06:04:00.393855+00:00",
-   "heat": 9.21
+   "heat": 10
   },
   {
    "title": "Why is Palestine uniting football’s fiercest rivals?",
@@ -1995,21 +2205,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T06:04:00.393855+00:00",
-   "heat": 9.09
-  },
-  {
-   "title": "洩露錄音稱人類「愚蠢」並使用侮辱性言辭 Meta AI 主管致歉",
-   "summary": "Meta首席AI主管汪滔在私下場合稱人類「愚蠢」並使用侮辱性詞彙，錄音外洩後道歉但他表示言論被斷章取義，原意是在探討AI未來的挑釁性情景。",
-   "url": "https://www.bbc.com/zhongwen/articles/cwdrrg3dd2leo/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "source_tier": "权威媒体",
-   "category": "科技与科学",
-   "region": "全球",
-   "published_at": "2026-12-31T05:41:10+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T06:04:00.393855+00:00",
-   "heat": 13.01
+   "heat": 6
   },
   {
    "title": "Brazilian footballer Diogenes dies in speedboat accident",
@@ -2023,49 +2219,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T06:04:00.393855+00:00",
-   "heat": 8.62
-  },
-  {
-   "title": "Wildfire Was Rare in Highland Scotland. Now It’s Charred, and Scared.",
-   "summary": "As climate change brings unfamiliar heat and drought to Britain, the carbon-rich peat that blankets parts of the Scottish Highlands is increasingly at risk.",
-   "url": "https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html",
-   "source": "The New York Times",
-   "source_tier": "主流媒体",
-   "category": "科技与科学",
-   "region": "欧洲",
-   "published_at": "2026-12-31T05:01:10+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T06:04:00.393855+00:00",
-   "heat": 9.35
-  },
-  {
-   "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
-   "summary": "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power. They talk about vampirism, recipes and the ‘glacial’ speed of awareness about the AI apocalypse The reasons people write films are generally quite self-serving…",
-   "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
-   "source": "The Guardian",
-   "source_tier": "主流媒体",
-   "category": "科技与科学",
-   "region": "全球",
-   "published_at": "2026-12-31T05:00:44+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T06:04:00.393855+00:00",
-   "heat": 13.34
-  },
-  {
-   "title": "Best of 2026: Michael Pollan on why AI will never be conscious – podcast",
-   "summary": "Why is it like something to be ourselves and how do physical processes create our subjective experience? These questions get to the heart of the knotty problem of consciousness, and they provided the spark for the latest book from award-winning author and journalist Michael Polla…",
-   "url": "https://www.theguardian.com/science/audio/2026/dec/31/best-of-2026-michael-pollan-why-ai-will-never-be-conscious-podcast",
-   "source": "The Guardian",
-   "source_tier": "主流媒体",
-   "category": "科技与科学",
-   "region": "美洲",
-   "published_at": "2026-12-31T05:00:41+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T06:04:00.393855+00:00",
-   "heat": 9.34
+   "heat": 6
   },
   {
    "title": "'Wallace & Gromit' creator Nick Park knighted by King Charles",
@@ -2079,35 +2233,7 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T06:04:00.393855+00:00",
-   "heat": 6.99
-  },
-  {
-   "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
-   "summary": "Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.",
-   "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
-   "source": "The New York Times",
-   "source_tier": "主流媒体",
-   "category": "科技与科学",
-   "region": "美洲",
-   "published_at": "2026-12-31T02:43:03+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-30T17:39:03.638884+00:00",
-   "heat": 7.04
-  },
-  {
-   "title": "Monkey see, monkey tee: how internet memes become merch ‘within minutes’",
-   "summary": "Whichever viral animal captured your heart this year – be it Punch the monkey or Neil the seal – you could buy the T-shirt, sticker or mug almost instantly Get our weekend culture and lifestyle email In 2026, by the time a viral story surfaced in most group chats, someone was lik…",
-   "url": "https://www.theguardian.com/fashion/2026/dec/31/how-internet-memes-become-merch-within-minutes-punch-the-monkey-neil-the-seal",
-   "source": "The Guardian",
-   "source_tier": "主流媒体",
-   "category": "科技与科学",
-   "region": "全球",
-   "published_at": "2026-12-31T02:25:54+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T06:04:00.393855+00:00",
-   "heat": 7
+   "heat": 6
   },
   {
    "title": "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players",
@@ -2121,132 +2247,6 @@
    "why_it_matters": null,
    "opportunity": null,
    "first_seen": "2026-12-31T14:22:32.789621+00:00",
-   "heat": 10
-  },
-  {
-   "title": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
-   "summary": "AI was enabling cyberattacks on an \"industrial scale,\" according to French Prime Minister Sebastien Lecornu. The latest targets were the websites of the French National Assembly and a page on parliamentary elections.",
-   "url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf",
-   "source": "DW 德国之声",
-   "source_tier": "权威媒体",
-   "category": "科技与科学",
-   "region": "欧洲",
-   "published_at": "2026-12-31T01:31:00+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T06:04:00.393855+00:00",
-   "heat": 6
-  },
-  {
-   "title": "Can the food we eat boost our mood?",
-   "summary": "There is a deep connection between our mind and our gut - so could the right foods boost our mental health?",
-   "url": "https://www.bbc.co.uk/news/articles/cwddd7l337pqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "source_tier": "权威媒体",
-   "category": "社会与生活",
-   "region": "全球",
-   "published_at": "2026-12-31T01:18:06+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T06:04:00.393855+00:00",
-   "heat": 10
-  },
-  {
-   "title": "England's record-breaking coastal path facing rerouting in battle with sea",
-   "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
-   "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "source_tier": "权威媒体",
-   "category": "科技与科学",
-   "region": "全球",
-   "published_at": "2026-12-31T00:10:50+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T06:04:00.393855+00:00",
-   "heat": 14
-  },
-  {
-   "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-   "summary": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.",
-   "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
-   "source": "NPR",
-   "source_tier": "主流媒体",
-   "category": "社会与生活",
-   "region": "美洲",
-   "published_at": "2026-12-30T22:44:09+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-30T23:31:51.372037+00:00",
-   "heat": 7
-  },
-  {
-   "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
-   "summary": "Officials denied that any data was stolen in a cyberattack that halted Ecuador’s ID and passport services. But amid a surge in A.I.-driven hacks, lawmakers and security firms raised alarms.",
-   "url": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
-   "source": "The New York Times",
-   "source_tier": "主流媒体",
-   "category": "社会与生活",
-   "region": "全球",
-   "published_at": "2026-12-30T22:31:23+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-30T23:31:51.372037+00:00",
-   "heat": 7
-  },
-  {
-   "title": "A tiny shrew, a spotted cat and 2026's other animal discoveries",
-   "summary": "It was a big year for species discovery. Scientists identified the first new species of cat and penguin in more than a century. And many more, less charismatic, critters.",
-   "url": "https://www.npr.org/2026/12/30/nx-s1-6081743/a-tiny-shrew-a-spotted-cat-and-2026s-other-animal-discoveries",
-   "source": "NPR",
-   "source_tier": "主流媒体",
-   "category": "社会与生活",
-   "region": "美洲",
-   "published_at": "2026-12-30T22:24:17+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-31T21:20:47.143925+00:00",
-   "heat": 3
-  },
-  {
-   "title": "California will ring in the New Year with heavy rain and snow",
-   "summary": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead.",
-   "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
-   "source": "NPR",
-   "source_tier": "主流媒体",
-   "category": "社会与生活",
-   "region": "美洲",
-   "published_at": "2026-12-30T19:57:31+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-30T23:31:51.372037+00:00",
-   "heat": 3
-  },
-  {
-   "title": "'Giant of Northern Soul' Russ Winstanley dies",
-   "summary": "Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.",
-   "url": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "source_tier": "权威媒体",
-   "category": "社会与生活",
-   "region": "全球",
-   "published_at": "2026-12-30T19:39:41+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-30T09:15:13.967762+00:00",
-   "heat": 10
-  },
-  {
-   "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-   "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-   "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "source_tier": "权威媒体",
-   "category": "社会与生活",
-   "region": "全球",
-   "published_at": "2026-12-30T17:50:01+00:00",
-   "why_it_matters": null,
-   "opportunity": null,
-   "first_seen": "2026-12-30T01:50:55.170910+00:00",
    "heat": 10
   }
  ]
